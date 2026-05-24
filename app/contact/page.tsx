@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { MessageCircle, Phone, MapPin, Mail, ArrowRight } from "lucide-react";
+import { MessageCircle, Phone, MapPin, ArrowRight } from "lucide-react";
 import TrustBar from "@/components/TrustBar";
 import SectionReveal from "@/components/SectionReveal";
 

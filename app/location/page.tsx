@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { MessageCircle, MapPin, Clock, ArrowRight } from "lucide-react";
 import TrustBar from "@/components/TrustBar";
 import SectionReveal from "@/components/SectionReveal";
