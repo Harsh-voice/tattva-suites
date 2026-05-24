@@ -253,7 +253,7 @@ export default function HomePage() {
                   className="font-display font-normal text-[#1A1714] leading-tight mb-10"
                   style={{ fontSize: "clamp(36px, 4vw, 52px)", letterSpacing: "0.06em" }}
                 >
-                  5 minutes from Pune's largest IT park.
+                  5 minutes from Pune&apos;s largest IT park.
                 </h2>
               </SectionReveal>
               <div className="grid grid-cols-2 gap-px bg-[#E8DDD0]">
