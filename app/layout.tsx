@@ -1,25 +1,28 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Raleway, Cormorant_Garamond } from "next/font/google";
+import { Spectral, Source_Sans_3, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
-const playfair = Playfair_Display({
+// Spectral — Aman Resorts' own serif fallback. Editorial, ultra-refined.
+const spectral = Spectral({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["200", "300", "400", "500", "600", "700", "800"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
   display: "swap",
 });
 
-const raleway = Raleway({
+// Source Sans 3 — literally used by Aman for UI/body copy. Clean, premium.
+const sourceSans = Source_Sans_3({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
   variable: "--font-dm",
   display: "swap",
 });
 
+// Cormorant Garamond — thin elegant strokes for stat numbers.
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
@@ -74,7 +77,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${raleway.variable} ${cormorant.variable}`}
+      className={`${spectral.variable} ${sourceSans.variable} ${cormorant.variable}`}
     >
       <body className="bg-[#FAF8F4] text-[#2C2820] font-dm antialiased">
         <Navbar />
