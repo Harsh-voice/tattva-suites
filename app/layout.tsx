@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import { EB_Garamond, Jost, Cormorant_Garamond } from "next/font/google";
+import { Bodoni_Moda, Jost, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
-// EB Garamond — classical Garamond, closest Google Fonts match to Taj Hotels'
-// refined serif headlines. Thin, elegant, authoritative.
-const ebGaramond = EB_Garamond({
+// Bodoni Moda — extreme thick-thin stroke contrast. Used by Vogue, Harper's
+// Bazaar, and Italian luxury brands. Unmistakably high-fashion and premium.
+const bodoni = Bodoni_Moda({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700", "800", "900"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
   display: "swap",
@@ -79,7 +79,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${ebGaramond.variable} ${jost.variable} ${cormorant.variable}`}
+      className={`${bodoni.variable} ${jost.variable} ${cormorant.variable}`}
     >
       <body className="bg-[#FAF8F4] text-[#2C2820] font-dm antialiased">
         <Navbar />
