@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bodoni_Moda, Jost, Cormorant_Garamond } from "next/font/google";
+import { Bodoni_Moda, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -15,17 +15,17 @@ const bodoni = Bodoni_Moda({
   display: "swap",
 });
 
-// Jost — geometric modern sans-serif used by luxury property brands.
-// Clean, minimal, pairs perfectly with classical serifs.
-const jost = Jost({
+// Cormorant Garamond — for all body/UI text (weight 300, tracked uppercase style)
+const cormorantText = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "600"],
+  weight: ["300", "400", "500", "600"],
+  style: ["normal", "italic"],
   variable: "--font-dm",
   display: "swap",
 });
 
-// Cormorant Garamond — ultra-thin strokes for stat numbers.
-const cormorant = Cormorant_Garamond({
+// Cormorant Garamond — for stat numbers (same family, separate variable)
+const cormorantNumber = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
@@ -79,7 +79,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${bodoni.variable} ${jost.variable} ${cormorant.variable}`}
+      className={`${bodoni.variable} ${cormorantText.variable} ${cormorantNumber.variable}`}
     >
       <body className="bg-[#FAF8F4] text-[#2C2820] font-dm antialiased">
         <Navbar />
