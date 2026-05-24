@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowRight, MessageCircle, CheckCircle2 } from "lucide-react";
+import { MessageCircle, CheckCircle2 } from "lucide-react";
 import TrustBar from "@/components/TrustBar";
 import SectionReveal from "@/components/SectionReveal";
 import RoomCard from "@/components/RoomCard";
