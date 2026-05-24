@@ -250,13 +250,13 @@ export default function HomePage() {
                   <SectionReveal key={label} delay={i * 0.1}>
                     <div className="bg-[#FAF8F4] p-6">
                       <p
-                        className="font-dm text-[#BFA06A] leading-none mb-1"
-                        style={{ fontSize: "64px", fontWeight: 200, letterSpacing: "-0.03em" }}
+                        className="font-number text-[#BFA06A] leading-none mb-1"
+                        style={{ fontSize: "68px", fontWeight: 300, letterSpacing: "-0.02em" }}
                       >
                         {value}
                         <span
-                          className="font-dm text-[#BFA06A]"
-                          style={{ fontSize: "16px", fontWeight: 300, marginLeft: "4px", letterSpacing: "0.05em" }}
+                          className="font-number text-[#BFA06A]"
+                          style={{ fontSize: "18px", fontWeight: 300, marginLeft: "4px", letterSpacing: "0.04em" }}
                         >
                           {unit}
                         </span>

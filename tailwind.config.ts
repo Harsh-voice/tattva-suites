@@ -22,6 +22,7 @@ const config: Config = {
       fontFamily: {
         cormorant: ["var(--font-cormorant)", "Georgia", "serif"],
         dm: ["var(--font-dm)", "system-ui", "sans-serif"],
+        number: ["var(--font-number)", "Georgia", "serif"],
       },
       maxWidth: {
         container: "1200px",

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Raleway } from "next/font/google";
+import { Playfair_Display, Raleway, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -17,6 +17,14 @@ const raleway = Raleway({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
   variable: "--font-dm",
+  display: "swap",
+});
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-number",
   display: "swap",
 });
 
@@ -66,7 +74,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${raleway.variable}`}
+      className={`${playfair.variable} ${raleway.variable} ${cormorant.variable}`}
     >
       <body className="bg-[#FAF8F4] text-[#2C2820] font-dm antialiased">
         <Navbar />

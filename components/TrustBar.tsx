@@ -60,17 +60,17 @@ export default function TrustBar({ dark = false }: Props) {
               )}
               {/* Big number */}
               <p
-                className="font-dm leading-none mb-2"
+                className="font-number leading-none mb-2"
                 style={{
-                  fontSize: "42px",
+                  fontSize: "44px",
                   color: "#BFA06A",
                   fontWeight: 300,
-                  letterSpacing: "-0.03em",
+                  letterSpacing: "-0.02em",
                 }}
               >
                 {value}
                 {suffix && (
-                  <span style={{ fontSize: "22px", color: "#BFA06A", fontWeight: 300 }}>
+                  <span className="font-number" style={{ fontSize: "22px", color: "#BFA06A", fontWeight: 300 }}>
                     {suffix}
                   </span>
                 )}
