@@ -1,28 +1,30 @@
 import type { Metadata } from "next";
-import { Spectral, Source_Sans_3, Cormorant_Garamond } from "next/font/google";
+import { EB_Garamond, Jost, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
-// Spectral — Aman Resorts' own serif fallback. Editorial, ultra-refined.
-const spectral = Spectral({
+// EB Garamond — classical Garamond, closest Google Fonts match to Taj Hotels'
+// refined serif headlines. Thin, elegant, authoritative.
+const ebGaramond = EB_Garamond({
   subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700", "800"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
   display: "swap",
 });
 
-// Source Sans 3 — literally used by Aman for UI/body copy. Clean, premium.
-const sourceSans = Source_Sans_3({
+// Jost — geometric modern sans-serif used by luxury property brands.
+// Clean, minimal, pairs perfectly with classical serifs.
+const jost = Jost({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["200", "300", "400", "500", "600"],
   variable: "--font-dm",
   display: "swap",
 });
 
-// Cormorant Garamond — thin elegant strokes for stat numbers.
+// Cormorant Garamond — ultra-thin strokes for stat numbers.
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
@@ -77,7 +79,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spectral.variable} ${sourceSans.variable} ${cormorant.variable}`}
+      className={`${ebGaramond.variable} ${jost.variable} ${cormorant.variable}`}
     >
       <body className="bg-[#FAF8F4] text-[#2C2820] font-dm antialiased">
         <Navbar />
