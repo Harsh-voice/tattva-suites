@@ -112,7 +112,7 @@ export default function Navbar() {
             className="lg:hidden bg-[#FAF8F4] border-t border-[#F5EFE6] overflow-hidden"
           >
             <nav className="px-6 py-8 flex flex-col gap-0">
-              {NAV_LINKS.map(({ href, label }, i) => (
+              {NAV_LINKS.map(({ href, label }) => (
                 <Link
                   key={href}
                   href={href}
