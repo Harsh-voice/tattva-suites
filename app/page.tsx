@@ -63,16 +63,43 @@ export default function HomePage() {
       <TrustBar />
 
       {/* ── About Teaser ── */}
-      <section className="py-24 lg:py-32 bg-[#FAF8F4]">
+      <section className="py-24 lg:py-36 bg-[#FAF8F4] overflow-hidden">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <SectionReveal direction="left">
               <div className="relative">
-                <div className="aspect-[4/3] bg-[#1A1714] flex items-end p-10 overflow-hidden">
+                {/* Background watermark "01" */}
+                <span
+                  className="absolute -top-6 -left-4 font-cormorant font-bold text-[#1A1714] select-none pointer-events-none leading-none z-0"
+                  style={{ fontSize: "200px", opacity: 0.04 }}
+                >
+                  01
+                </span>
+
+                <div className="aspect-[4/3] bg-[#1A1714] flex items-end p-10 overflow-hidden relative z-10">
+                  {/* Rotated vertical text along left edge */}
+                  <div
+                    className="absolute left-0 top-0 bottom-0 flex items-center justify-center"
+                    style={{ width: "36px" }}
+                  >
+                    <span
+                      className="font-dm text-[#BFA06A] tracking-[0.22em] uppercase select-none"
+                      style={{
+                        fontSize: "8px",
+                        fontWeight: 500,
+                        writingMode: "vertical-rl",
+                        transform: "rotate(180deg)",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      WHERE KHARADI WORKS, WE LIVE
+                    </span>
+                  </div>
+
                   <span className="absolute top-4 right-6 font-cormorant text-[140px] font-bold text-white/[0.04] leading-none select-none pointer-events-none">
                     19
                   </span>
-                  <div className="relative z-10">
+                  <div className="relative z-10 ml-6">
                     <p className="font-dm text-[10px] tracking-[0.2em] uppercase text-[#BFA06A] mb-2">
                       Established 2024
                     </p>
@@ -82,7 +109,7 @@ export default function HomePage() {
                     </p>
                   </div>
                 </div>
-                <div className="absolute -bottom-4 -right-4 w-20 h-20 border-r-2 border-b-2 border-[#BFA06A]/50" />
+                <div className="absolute -bottom-4 -right-4 w-20 h-20 border-r-2 border-b-2 border-[#BFA06A]/50 z-10" />
               </div>
             </SectionReveal>
 
@@ -91,11 +118,13 @@ export default function HomePage() {
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
                   About Urban Nest
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-6">
+                <h2 className="font-cormorant font-bold text-[#1A1714] leading-tight mb-6"
+                  style={{ fontSize: "clamp(36px, 4vw, 52px)" }}
+                >
                   Built for women who don&apos;t want to choose between a career
                   and a home.
                 </h2>
-                <p className="font-dm text-[#7A6E63] leading-relaxed mb-8">
+                <p className="font-dm text-[#7A6E63] leading-relaxed mb-8" style={{ fontWeight: 300 }}>
                   Urban Nest exists because the best women in Kharadi&apos;s IT
                   corridor deserve accommodation that matches their ambition. Not
                   a bunk in a shared room. Not a room that smells like compromise.
@@ -119,15 +148,19 @@ export default function HomePage() {
       </section>
 
       {/* ── Rooms ── */}
-      <section className="py-24 lg:py-32 bg-[#F5EFE6]">
+      <section className="py-24 lg:py-36 bg-[#F5EFE6]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <SectionReveal>
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
               <div>
-                <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
-                  Accommodation
+                {/* Chapter label */}
+                <p className="font-dm text-[10px] tracking-[0.3em] uppercase text-[#BFA06A] mb-2">
+                  04 ROOM TYPES
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight">
+                <h2
+                  className="font-cormorant font-bold text-[#1A1714] leading-tight"
+                  style={{ fontSize: "clamp(48px, 6vw, 72px)" }}
+                >
                   Four room types.
                   <br />
                   One standard of living.
@@ -174,31 +207,49 @@ export default function HomePage() {
       </section>
 
       {/* ── Location Advantage ── */}
-      <section className="py-24 lg:py-32 bg-[#FAF8F4]">
+      <section className="py-24 lg:py-36 bg-[#FAF8F4]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
+          {/* Thin gold rule above section */}
+          <div
+            className="mb-16 lg:mb-20"
+            style={{ height: "1px", background: "rgba(191,160,106,0.25)" }}
+          />
+
           <div className="grid lg:grid-cols-[1fr_1px_1fr] gap-0 lg:gap-16 items-start">
             <div className="lg:pr-16">
               <SectionReveal>
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
                   Location
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-10">
+                <h2
+                  className="font-cormorant font-bold text-[#1A1714] leading-tight mb-10"
+                  style={{ fontSize: "clamp(36px, 4vw, 52px)" }}
+                >
                   You&apos;re 5 minutes from Pune&apos;s biggest IT park.
                 </h2>
               </SectionReveal>
               <div className="grid grid-cols-2 gap-px bg-[#E8DDD0]">
                 {[
-                  { value: "5 min", label: "EON IT Park" },
-                  { value: "6 min", label: "WTC Kharadi" },
-                  { value: "12 min", label: "Pune Airport" },
-                  { value: "1 min", label: "Shell Pump" },
-                ].map(({ value, label }, i) => (
+                  { value: "5", unit: "min", label: "EON IT Park" },
+                  { value: "6", unit: "min", label: "WTC Kharadi" },
+                  { value: "12", unit: "min", label: "Pune Airport" },
+                  { value: "1", unit: "min", label: "Shell Pump" },
+                ].map(({ value, unit, label }, i) => (
                   <SectionReveal key={label} delay={i * 0.1}>
                     <div className="bg-[#FAF8F4] p-6">
-                      <p className="font-cormorant text-4xl font-bold text-[#BFA06A] leading-none mb-1">
+                      <p
+                        className="font-cormorant font-bold text-[#BFA06A] leading-none mb-1"
+                        style={{ fontSize: "72px" }}
+                      >
                         {value}
+                        <span
+                          className="font-dm text-[#BFA06A]"
+                          style={{ fontSize: "18px", fontWeight: 300, marginLeft: "4px" }}
+                        >
+                          {unit}
+                        </span>
                       </p>
-                      <p className="font-dm text-xs text-[#7A6E63]">{label}</p>
+                      <p className="font-dm text-xs text-[#7A6E63] tracking-wide">{label}</p>
                     </div>
                   </SectionReveal>
                 ))}
@@ -248,20 +299,22 @@ export default function HomePage() {
       </section>
 
       {/* ── Amenities Strip ── */}
-      <section className="py-16 bg-[#1A1714] border-y border-[#2C2820]">
+      <section className="py-20 bg-[#1A1714] border-y border-[#2C2820]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <SectionReveal>
-            <p className="font-dm text-[10px] tracking-[0.25em] uppercase text-[#BFA06A] text-center mb-10">
+            <p className="font-dm text-[10px] tracking-[0.3em] uppercase text-[#BFA06A] text-center mb-12">
               Every room includes
             </p>
           </SectionReveal>
-          <div className="grid grid-cols-4 lg:grid-cols-8 gap-6 lg:gap-8">
+          <div className="grid grid-cols-4 lg:grid-cols-8 gap-6 lg:gap-10">
             {AMENITY_STRIP.map(({ label, Icon }, i) => (
               <SectionReveal key={label} delay={i * 0.06}>
-                <div className="flex flex-col items-center gap-3 group cursor-default">
-                  <div className="w-11 h-11 border border-[#2C2820] group-hover:border-[#BFA06A] flex items-center justify-center transition-colors duration-300">
+                <div className="flex flex-col items-center gap-3.5 group cursor-default">
+                  <div
+                    className="w-14 h-14 border border-[#2C2820] flex items-center justify-center transition-all duration-300 group-hover:border-[#BFA06A] group-hover:shadow-[0_0_16px_rgba(191,160,106,0.18)]"
+                  >
                     <Icon
-                      size={18}
+                      size={20}
                       strokeWidth={1.5}
                       className="text-[#7A6E63] group-hover:text-[#BFA06A] transition-colors duration-300"
                     />
@@ -274,10 +327,10 @@ export default function HomePage() {
             ))}
           </div>
           <SectionReveal delay={0.5}>
-            <div className="text-center mt-10">
+            <div className="text-center mt-12">
               <Link
                 href="/amenities"
-                className="font-dm text-xs tracking-[0.15em] uppercase text-[#BFA06A] hover:text-[#D4B88A] transition-colors"
+                className="font-dm text-xs tracking-[0.18em] uppercase text-[#BFA06A] hover:text-[#D4B88A] transition-colors"
               >
                 Full amenities list →
               </Link>
@@ -286,8 +339,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Gallery Teaser ── */}
-      <section className="py-24 lg:py-32 bg-[#FAF8F4]">
+      {/* ── Gallery Teaser — Editorial Bento Grid ── */}
+      <section className="py-24 lg:py-36 bg-[#FAF8F4]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <SectionReveal>
             <div className="flex items-end justify-between mb-10">
@@ -295,7 +348,10 @@ export default function HomePage() {
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
                   Gallery
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714]">
+                <h2
+                  className="font-cormorant font-bold text-[#1A1714]"
+                  style={{ fontSize: "clamp(36px, 4vw, 52px)" }}
+                >
                   See the space.
                 </h2>
               </div>
@@ -312,23 +368,75 @@ export default function HomePage() {
             </div>
           </SectionReveal>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-            {GALLERY_PLACEHOLDERS.map(({ label, bg }, i) => (
-              <SectionReveal key={label} delay={i * 0.1}>
-                <div
-                  className={`group aspect-square bg-gradient-to-br ${bg} overflow-hidden relative cursor-pointer`}
-                >
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <span className="font-cormorant text-6xl text-white/[0.07] font-bold select-none">
-                      {label.charAt(0)}
-                    </span>
-                  </div>
-                  <div className="absolute inset-0 flex items-end p-5 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
-                    <span className="font-dm text-sm text-white">{label}</span>
-                  </div>
+          {/* Asymmetric editorial bento grid */}
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3" style={{ gridAutoRows: "240px" }}>
+            {/* Image 1: 2-col × 2-row (large hero) */}
+            <SectionReveal delay={0}>
+              <div
+                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[0].bg} overflow-hidden relative cursor-pointer col-span-1 lg:col-span-2 row-span-2`}
+                style={{ height: "100%" }}
+              >
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="font-cormorant text-8xl text-white/[0.05] font-bold select-none">
+                    {GALLERY_PLACEHOLDERS[0].label.charAt(0)}
+                  </span>
                 </div>
-              </SectionReveal>
-            ))}
+                <div className="absolute inset-0 flex items-end p-7 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
+                  <span className="font-dm text-sm text-white tracking-wide">{GALLERY_PLACEHOLDERS[0].label}</span>
+                </div>
+              </div>
+            </SectionReveal>
+
+            {/* Image 2: 1-col × 1-row */}
+            <SectionReveal delay={0.1}>
+              <div
+                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[1].bg} overflow-hidden relative cursor-pointer`}
+                style={{ height: "100%" }}
+              >
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="font-cormorant text-6xl text-white/[0.05] font-bold select-none">
+                    {GALLERY_PLACEHOLDERS[1].label.charAt(0)}
+                  </span>
+                </div>
+                <div className="absolute inset-0 flex items-end p-5 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
+                  <span className="font-dm text-sm text-white">{GALLERY_PLACEHOLDERS[1].label}</span>
+                </div>
+              </div>
+            </SectionReveal>
+
+            {/* Image 3: 1-col × 1-row */}
+            <SectionReveal delay={0.15}>
+              <div
+                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[2].bg} overflow-hidden relative cursor-pointer`}
+                style={{ height: "100%" }}
+              >
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="font-cormorant text-6xl text-white/[0.05] font-bold select-none">
+                    {GALLERY_PLACEHOLDERS[2].label.charAt(0)}
+                  </span>
+                </div>
+                <div className="absolute inset-0 flex items-end p-5 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
+                  <span className="font-dm text-sm text-white">{GALLERY_PLACEHOLDERS[2].label}</span>
+                </div>
+              </div>
+            </SectionReveal>
+
+            {/* Image 4: 2-col × 1-row banner */}
+            <SectionReveal delay={0.2}>
+              <div
+                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[3].bg} overflow-hidden relative cursor-pointer col-span-2 lg:col-span-3`}
+                style={{ height: "100%" }}
+              >
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="font-cormorant text-8xl text-white/[0.05] font-bold select-none">
+                    {GALLERY_PLACEHOLDERS[3].label.charAt(0)}
+                  </span>
+                </div>
+                <div className="absolute inset-0 flex items-end p-7 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
+                  <span className="font-dm text-sm text-white tracking-wide">{GALLERY_PLACEHOLDERS[3].label}</span>
+                </div>
+              </div>
+            </SectionReveal>
           </div>
 
           <SectionReveal delay={0.4}>
@@ -340,9 +448,20 @@ export default function HomePage() {
       </section>
 
       {/* ── CTA Section ── */}
-      <section className="py-24 lg:py-32 bg-[#1A1714] relative overflow-hidden">
+      <section className="py-28 lg:py-40 relative overflow-hidden" style={{
+        background: "linear-gradient(135deg, #1A1714 0%, #201C17 50%, #1A1410 100%)",
+      }}>
+        {/* Subtle warm radial glow */}
         <div
-          className="absolute inset-0 pointer-events-none opacity-25"
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              "radial-gradient(ellipse 70% 50% at 50% 100%, rgba(191,160,106,0.07) 0%, transparent 70%)",
+          }}
+        />
+        {/* Grain overlay */}
+        <div
+          className="absolute inset-0 pointer-events-none opacity-[0.20]"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E")`,
             backgroundSize: "200px",
@@ -350,17 +469,25 @@ export default function HomePage() {
         />
         <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10 text-center">
           <SectionReveal>
-            <p className="font-dm text-[11px] tracking-[0.25em] uppercase text-[#BFA06A] mb-5">
+            <p className="font-dm text-[11px] tracking-[0.3em] uppercase text-[#BFA06A] mb-6">
               Get In Touch
             </p>
-            <h2 className="font-cormorant text-4xl lg:text-6xl font-bold text-white leading-tight mb-6 max-w-3xl mx-auto">
+            {/* Thin gold divider */}
+            <div className="w-10 h-px bg-[#BFA06A] mx-auto mb-8" />
+            <h2
+              className="font-cormorant font-bold text-white leading-tight mb-4 max-w-3xl mx-auto"
+              style={{ fontSize: "clamp(52px, 7vw, 88px)" }}
+            >
               Ready to make Urban Nest your home?
             </h2>
-            <p className="font-dm text-base text-white/45 max-w-lg mx-auto mb-8">
+            <p className="font-cormorant italic text-white/35 mb-8" style={{ fontSize: "22px" }}>
+              ready when you are.
+            </p>
+            <p className="font-dm text-base text-white/45 max-w-lg mx-auto mb-8" style={{ fontWeight: 300 }}>
               Rooms fill up fast. Message us today to check availability and
               schedule a visit.
             </p>
-            <div className="flex flex-wrap items-center justify-center gap-4 mb-10 text-[#7A6E63] font-dm text-xs">
+            <div className="flex flex-wrap items-center justify-center gap-4 mb-10 text-[#7A6E63] font-dm text-xs tracking-wider">
               <span>4.4★ Google Rating</span>
               <span className="w-1 h-1 rounded-full bg-[#2C2820]" />
               <span>Ladies-only property</span>
@@ -372,7 +499,7 @@ export default function HomePage() {
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-8 py-4 transition-all duration-200 hover:shadow-lg active:scale-95"
+                className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-8 py-4 transition-all duration-200 hover:shadow-[0_8px_24px_rgba(191,160,106,0.25)] active:scale-95"
               >
                 <MessageCircle size={18} />
                 Enquire on WhatsApp
