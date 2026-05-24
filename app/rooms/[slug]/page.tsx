@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!room) return {};
   return {
     title: `${room.name} — Urban Nest Kharadi`,
-    description: `${room.shortDesc} | Urban Nest Premium Ladies PG, Kharadi Pune. ${room.units} units available.`,
+    description: `${room.shortDesc} | Urban Nest Premium Ladies PG, Kharadi Pune.`,
   };
 }
 
@@ -100,7 +100,7 @@ export default function RoomDetailPage({ params }: Props) {
             {/* Right — room details */}
             <div className="lg:sticky lg:top-28">
               <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
-                {room.units} units available
+                Premium · Kharadi, Pune
               </p>
               <h1 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-2">
                 {room.name}

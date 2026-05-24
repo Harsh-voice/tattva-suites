@@ -10,6 +10,7 @@ export type Room = {
   highlights: string[];
   features: string[];
   heroPlaceholder: string;
+  image: string;
 };
 
 export const rooms: Room[] = [
@@ -40,6 +41,7 @@ export const rooms: Room[] = [
       "Power backup for essentials",
     ],
     heroPlaceholder: "3bhk",
+    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80",
   },
   {
     slug: "2bhk-suite",
@@ -68,6 +70,7 @@ export const rooms: Room[] = [
       "Power backup",
     ],
     heroPlaceholder: "2bhk",
+    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80",
   },
   {
     slug: "king-room",
@@ -97,6 +100,7 @@ export const rooms: Room[] = [
       "24-hour CCTV & smart door lock",
     ],
     heroPlaceholder: "king",
+    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80",
   },
   {
     slug: "deluxe-room",
@@ -125,5 +129,6 @@ export const rooms: Room[] = [
       "Power backup",
     ],
     heroPlaceholder: "deluxe",
+    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80",
   },
 ];

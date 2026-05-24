@@ -3,13 +3,7 @@ const STATS = [
     value: "4.4",
     suffix: "★",
     label: "Google Rating",
-    sub: "7 verified reviews",
-  },
-  {
-    value: "19",
-    suffix: "",
-    label: "Premium Units",
-    sub: "Across 4 room types",
+    sub: "Verified reviews",
   },
   {
     value: "100%",
@@ -22,6 +16,12 @@ const STATS = [
     suffix: " min",
     label: "EON IT Park",
     sub: "Prime Kharadi corridor",
+  },
+  {
+    value: "24",
+    suffix: "/7",
+    label: "Security",
+    sub: "CCTV & smart locks",
   },
 ];
 
@@ -60,16 +60,17 @@ export default function TrustBar({ dark = false }: Props) {
               )}
               {/* Big number */}
               <p
-                className="font-cormorant font-bold leading-none mb-2"
+                className="font-dm leading-none mb-2"
                 style={{
                   fontSize: "42px",
                   color: "#BFA06A",
-                  letterSpacing: "-0.02em",
+                  fontWeight: 300,
+                  letterSpacing: "-0.03em",
                 }}
               >
                 {value}
                 {suffix && (
-                  <span style={{ fontSize: "26px", color: "#BFA06A" }}>
+                  <span style={{ fontSize: "22px", color: "#BFA06A", fontWeight: 300 }}>
                     {suffix}
                   </span>
                 )}

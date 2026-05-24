@@ -114,8 +114,9 @@ export default function HeroSection() {
               className="font-dm text-[15px] lg:text-[16px] text-white/50 max-w-[460px] leading-[1.75] mb-10"
               style={{ fontWeight: 300 }}
             >
-              19 fully furnished units, 5 minutes from EON IT Park. Designed
-              exclusively for women who take their career and comfort seriously.
+              Fully furnished suites and private rooms, 5 minutes from EON IT
+              Park. Designed exclusively for women who take their career and
+              comfort seriously.
             </motion.p>
 
             <motion.div

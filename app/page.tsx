@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   MessageCircle,
@@ -23,7 +24,7 @@ import { rooms } from "@/data/rooms";
 export const metadata: Metadata = {
   title: "Urban Nest — Premium Ladies PG in Kharadi, Pune",
   description:
-    "Premium ladies-only PG in Kharadi, Pune. 5 min from EON IT Park & WTC. 19 fully furnished units with AC, Wi-Fi, balconies & 24/7 security.",
+    "Premium ladies-only PG in Kharadi, Pune. 5 min from EON IT Park & WTC. Fully furnished suites and rooms with AC, Wi-Fi, balconies & 24/7 security.",
 };
 
 const WA_LINK =
@@ -49,11 +50,23 @@ const LANDMARKS = [
   { num: "06", name: "Columbia Asia Hospital", dist: "1.8 km · ~5 min" },
 ];
 
-const GALLERY_PLACEHOLDERS = [
-  { label: "3 BHK Suite", bg: "from-[#2C2820] to-[#1A1714]" },
-  { label: "King Room", bg: "from-[#3D352C] to-[#2C2820]" },
-  { label: "Common Area", bg: "from-[#1A1714] to-[#2C2820]" },
-  { label: "Balcony View", bg: "from-[#2C2820] to-[#3D352C]" },
+const GALLERY_IMAGES = [
+  {
+    label: "King Room",
+    src: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    label: "Deluxe Room",
+    src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    label: "Suite Kitchen",
+    src: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    label: "3 BHK Suite",
+    src: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80",
+  },
 ];
 
 export default function HomePage() {
@@ -68,16 +81,18 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <SectionReveal direction="left">
               <div className="relative">
-                {/* Background watermark "01" */}
-                <span
-                  className="absolute -top-6 -left-4 font-cormorant font-bold text-[#1A1714] select-none pointer-events-none leading-none z-0"
-                  style={{ fontSize: "200px", opacity: 0.04 }}
-                >
-                  01
-                </span>
+                <div className="aspect-[4/3] overflow-hidden relative">
+                  <Image
+                    src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=85"
+                    alt="Suite interior"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                  {/* Dark overlay */}
+                  <div className="absolute inset-0 bg-black/40" />
 
-                <div className="aspect-[4/3] bg-[#1A1714] flex items-end p-10 overflow-hidden relative z-10">
-                  {/* Rotated vertical text along left edge */}
+                  {/* Vertical text along left edge */}
                   <div
                     className="absolute left-0 top-0 bottom-0 flex items-center justify-center"
                     style={{ width: "36px" }}
@@ -96,20 +111,17 @@ export default function HomePage() {
                     </span>
                   </div>
 
-                  <span className="absolute top-4 right-6 font-cormorant text-[140px] font-bold text-white/[0.04] leading-none select-none pointer-events-none">
-                    19
-                  </span>
-                  <div className="relative z-10 ml-6">
+                  <div className="absolute bottom-0 left-0 right-0 p-10 ml-6">
                     <p className="font-dm text-[10px] tracking-[0.2em] uppercase text-[#BFA06A] mb-2">
                       Established 2024
                     </p>
                     <p className="font-cormorant text-2xl text-white font-medium leading-snug">
-                      19 units, one address —<br />
+                      One address —<br />
                       Pune&apos;s finest ladies PG.
                     </p>
                   </div>
                 </div>
-                <div className="absolute -bottom-4 -right-4 w-20 h-20 border-r-2 border-b-2 border-[#BFA06A]/50 z-10" />
+                <div className="absolute -bottom-4 -right-4 w-20 h-20 border-r-2 border-b-2 border-[#BFA06A]/50" />
               </div>
             </SectionReveal>
 
@@ -238,13 +250,13 @@ export default function HomePage() {
                   <SectionReveal key={label} delay={i * 0.1}>
                     <div className="bg-[#FAF8F4] p-6">
                       <p
-                        className="font-cormorant font-bold text-[#BFA06A] leading-none mb-1"
-                        style={{ fontSize: "72px" }}
+                        className="font-dm text-[#BFA06A] leading-none mb-1"
+                        style={{ fontSize: "64px", fontWeight: 200, letterSpacing: "-0.03em" }}
                       >
                         {value}
                         <span
                           className="font-dm text-[#BFA06A]"
-                          style={{ fontSize: "18px", fontWeight: 300, marginLeft: "4px" }}
+                          style={{ fontSize: "16px", fontWeight: 300, marginLeft: "4px", letterSpacing: "0.05em" }}
                         >
                           {unit}
                         </span>
@@ -372,68 +384,64 @@ export default function HomePage() {
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-3" style={{ gridAutoRows: "240px" }}>
             {/* Image 1: 2-col × 2-row (large hero) */}
             <SectionReveal delay={0}>
-              <div
-                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[0].bg} overflow-hidden relative cursor-pointer col-span-1 lg:col-span-2 row-span-2`}
-                style={{ height: "100%" }}
-              >
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-cormorant text-8xl text-white/[0.05] font-bold select-none">
-                    {GALLERY_PLACEHOLDERS[0].label.charAt(0)}
-                  </span>
-                </div>
+              <div className="group overflow-hidden relative cursor-pointer col-span-1 lg:col-span-2 row-span-2" style={{ height: "100%" }}>
+                <Image
+                  src={GALLERY_IMAGES[0].src}
+                  alt={GALLERY_IMAGES[0].label}
+                  fill
+                  sizes="(max-width: 1024px) 50vw, 66vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
                 <div className="absolute inset-0 flex items-end p-7 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
-                  <span className="font-dm text-sm text-white tracking-wide">{GALLERY_PLACEHOLDERS[0].label}</span>
+                  <span className="font-dm text-sm text-white tracking-wide">{GALLERY_IMAGES[0].label}</span>
                 </div>
               </div>
             </SectionReveal>
 
             {/* Image 2: 1-col × 1-row */}
             <SectionReveal delay={0.1}>
-              <div
-                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[1].bg} overflow-hidden relative cursor-pointer`}
-                style={{ height: "100%" }}
-              >
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-cormorant text-6xl text-white/[0.05] font-bold select-none">
-                    {GALLERY_PLACEHOLDERS[1].label.charAt(0)}
-                  </span>
-                </div>
+              <div className="group overflow-hidden relative cursor-pointer" style={{ height: "100%" }}>
+                <Image
+                  src={GALLERY_IMAGES[1].src}
+                  alt={GALLERY_IMAGES[1].label}
+                  fill
+                  sizes="(max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
                 <div className="absolute inset-0 flex items-end p-5 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
-                  <span className="font-dm text-sm text-white">{GALLERY_PLACEHOLDERS[1].label}</span>
+                  <span className="font-dm text-sm text-white">{GALLERY_IMAGES[1].label}</span>
                 </div>
               </div>
             </SectionReveal>
 
             {/* Image 3: 1-col × 1-row */}
             <SectionReveal delay={0.15}>
-              <div
-                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[2].bg} overflow-hidden relative cursor-pointer`}
-                style={{ height: "100%" }}
-              >
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-cormorant text-6xl text-white/[0.05] font-bold select-none">
-                    {GALLERY_PLACEHOLDERS[2].label.charAt(0)}
-                  </span>
-                </div>
+              <div className="group overflow-hidden relative cursor-pointer" style={{ height: "100%" }}>
+                <Image
+                  src={GALLERY_IMAGES[2].src}
+                  alt={GALLERY_IMAGES[2].label}
+                  fill
+                  sizes="(max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
                 <div className="absolute inset-0 flex items-end p-5 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
-                  <span className="font-dm text-sm text-white">{GALLERY_PLACEHOLDERS[2].label}</span>
+                  <span className="font-dm text-sm text-white">{GALLERY_IMAGES[2].label}</span>
                 </div>
               </div>
             </SectionReveal>
 
-            {/* Image 4: 2-col × 1-row banner */}
+            {/* Image 4: full-width banner */}
             <SectionReveal delay={0.2}>
-              <div
-                className={`group bg-gradient-to-br ${GALLERY_PLACEHOLDERS[3].bg} overflow-hidden relative cursor-pointer col-span-2 lg:col-span-3`}
-                style={{ height: "100%" }}
-              >
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-cormorant text-8xl text-white/[0.05] font-bold select-none">
-                    {GALLERY_PLACEHOLDERS[3].label.charAt(0)}
-                  </span>
-                </div>
+              <div className="group overflow-hidden relative cursor-pointer col-span-2 lg:col-span-3" style={{ height: "100%" }}>
+                <Image
+                  src={GALLERY_IMAGES[3].src}
+                  alt={GALLERY_IMAGES[3].label}
+                  fill
+                  sizes="100vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
                 <div className="absolute inset-0 flex items-end p-7 opacity-0 group-hover:opacity-100 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300">
-                  <span className="font-dm text-sm text-white tracking-wide">{GALLERY_PLACEHOLDERS[3].label}</span>
+                  <span className="font-dm text-sm text-white tracking-wide">{GALLERY_IMAGES[3].label}</span>
                 </div>
               </div>
             </SectionReveal>
