@@ -1,69 +1,63 @@
 import type { Metadata } from "next";
-import { Bodoni_Moda, Cormorant_Garamond } from "next/font/google";
+import { Cinzel, EB_Garamond, Jost } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
-// Bodoni Moda — extreme thick-thin stroke contrast. Used by Vogue, Harper's
-// Bazaar, and Italian luxury brands. Unmistakably high-fashion and premium.
-const bodoni = Bodoni_Moda({
+const cinzel = Cinzel({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  weight: ["400", "500", "600"],
+  variable: "--font-display",
   display: "swap",
 });
 
-// Cormorant Garamond — for all body/UI text (weight 300, tracked uppercase style)
-const cormorantText = Cormorant_Garamond({
+const ebGaramond = EB_Garamond({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["400", "500"],
   style: ["normal", "italic"],
-  variable: "--font-dm",
+  variable: "--font-body",
   display: "swap",
 });
 
-// Cormorant Garamond — for stat numbers (same family, separate variable)
-const cormorantNumber = Cormorant_Garamond({
+const jost = Jost({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-number",
+  weight: ["300", "400", "500"],
+  variable: "--font-ui",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://urbannest.in"),
   title: {
-    default: "Urban Nest — Premium Ladies PG in Kharadi, Pune",
+    default: "Urban Nest — Boutique Hotel & Serviced Apartments, Kharadi Pune",
     template: "%s | Urban Nest Kharadi",
   },
   description:
-    "Premium ladies-only PG accommodation in Kharadi, Pune. 5 minutes from EON IT Park & WTC. Fully furnished rooms with AC, Wi-Fi, housekeeping & 24/7 security. Call 080077 99365.",
+    "Urban Nest is a boutique hotel and serviced apartments in Kharadi, Pune. 5 minutes from EON IT Park. Daily housekeeping, room service, 24-hour reception. From Rs. 2,800 per night.",
   keywords: [
-    "ladies PG Kharadi Pune",
-    "PG near EON IT Park",
-    "women PG Kharadi",
-    "furnished PG Pune",
-    "PG near WTC Kharadi",
-    "ladies hostel Kharadi",
-    "urban nest Pune",
-    "premium PG Pune",
+    "boutique hotel Kharadi Pune",
+    "service apartments Kharadi",
+    "hotel near Kharadi IT park",
+    "short stay apartments Pune",
+    "corporate stay Kharadi",
+    "premium hotel Mundwa road",
+    "hotel near EON IT Park",
+    "serviced apartments Pune",
   ],
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "Urban Nest",
-    title: "Urban Nest — Premium Ladies PG in Kharadi, Pune",
+    title: "Urban Nest — Boutique Hotel & Serviced Apartments, Kharadi Pune",
     description:
-      "Premium ladies-only PG accommodation in Kharadi, Pune. 5 minutes from EON IT Park & WTC. Fully furnished with AC, Wi-Fi, 24/7 security.",
+      "Boutique hotel and serviced apartments in Kharadi, Pune. 5 minutes from EON IT Park. Daily housekeeping, room service, 24-hour reception.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Urban Nest — Premium Ladies PG in Kharadi, Pune",
+    title: "Urban Nest — Boutique Hotel & Serviced Apartments, Kharadi Pune",
     description:
-      "Premium ladies-only PG in Kharadi, Pune. 5 min from EON IT Park.",
+      "Boutique hotel in Kharadi, Pune. 5 min from EON IT Park. From Rs. 2,800 / night.",
   },
   robots: {
     index: true,
@@ -79,9 +73,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${bodoni.variable} ${cormorantText.variable} ${cormorantNumber.variable}`}
+      className={`${cinzel.variable} ${ebGaramond.variable} ${jost.variable}`}
     >
-      <body className="bg-[#FAF8F4] text-[#2C2820] font-dm antialiased">
+      <body className="bg-[#FAF8F4] text-[#2C2820] font-ui antialiased">
         <Navbar />
         <main>{children}</main>
         <Footer />

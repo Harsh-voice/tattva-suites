@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, MessageCircle, Phone, CheckCircle2, ArrowRight } from "lucide-react";
+import { ArrowLeft, MessageCircle, Phone, ArrowRight } from "lucide-react";
 import SectionReveal from "@/components/SectionReveal";
 import TrustBar from "@/components/TrustBar";
 import RoomCard from "@/components/RoomCard";
@@ -18,12 +18,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!room) return {};
   return {
     title: `${room.name} — Urban Nest Kharadi`,
-    description: `${room.shortDesc} | Urban Nest Premium Ladies PG, Kharadi Pune.`,
+    description: `${room.shortDesc} | Urban Nest Boutique Hotel, Kharadi Pune. From ${room.priceNight} per night.`,
+    keywords: [
+      "boutique hotel Kharadi Pune",
+      "service apartments Kharadi",
+      `${room.name} Kharadi`,
+      "corporate stay Kharadi",
+    ],
   };
 }
 
 const WA_LINK =
-  "https://wa.me/918007799365?text=Hi%2C%20I'm%20interested%20in%20a%20room%20at%20Urban%20Nest";
+  "https://wa.me/918007799365?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Urban%20Nest.";
 
 const PLACEHOLDER_BG = [
   "from-[#2C2820] to-[#1A1714]",
@@ -50,7 +56,7 @@ export default function RoomDetailPage({ params }: Props) {
     <>
       {/* Breadcrumb */}
       <div className="bg-[#FAF8F4] border-b border-[#F0E8DE] pt-24">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-4 flex items-center gap-2 font-dm text-sm text-[#7A6E63]">
+        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-4 flex items-center gap-2 font-ui text-sm text-[#7A6E63] tracking-[0.08em]">
           <Link href="/rooms" className="hover:text-[#BFA06A] transition-colors flex items-center gap-1.5">
             <ArrowLeft size={14} />
             All Rooms
@@ -64,29 +70,28 @@ export default function RoomDetailPage({ params }: Props) {
       <section className="bg-[#FAF8F4]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-12 lg:py-16">
           <div className="grid lg:grid-cols-[1fr_360px] gap-10 lg:gap-16 items-start">
-            {/* Left — image + gallery */}
+            {/* Left — image */}
             <div>
               <div
                 className={`aspect-[16/9] bg-gradient-to-br ${bg} relative overflow-hidden mb-4`}
               >
                 <span
-                  className={`absolute top-4 left-4 font-dm text-[11px] font-medium tracking-[0.12em] uppercase px-3 py-1 ${BADGE_STYLES[room.badgeVariant]}`}
+                  className={`absolute top-4 left-4 font-ui text-[11px] font-medium tracking-[0.12em] uppercase px-3 py-1 ${BADGE_STYLES[room.badgeVariant]}`}
                 >
                   {room.badge}
                 </span>
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-cormorant text-[120px] text-white/[0.04] font-normal select-none leading-none">
+                  <span className="font-display text-white/[0.04] font-normal select-none leading-none" style={{ fontSize: "120px", letterSpacing: "0.04em" }}>
                     {room.heroPlaceholder.toUpperCase()}
                   </span>
                 </div>
                 <div className="absolute bottom-4 right-4">
-                  <span className="font-dm text-[10px] text-white/30 tracking-widest uppercase">
+                  <span className="font-ui text-[10px] text-white/30 tracking-widest uppercase">
                     Photo coming soon
                   </span>
                 </div>
               </div>
 
-              {/* Mini gallery row */}
               <div className="grid grid-cols-4 gap-2">
                 {[0, 1, 2, 3].map((i) => (
                   <div
@@ -97,25 +102,40 @@ export default function RoomDetailPage({ params }: Props) {
               </div>
             </div>
 
-            {/* Right — room details */}
+            {/* Right — details */}
             <div className="lg:sticky lg:top-28">
-              <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
-                Premium · Kharadi, Pune
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-3"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.2em" }}
+              >
+                Urban Nest · Kharadi, Pune
               </p>
-              <h1 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-2">
+              <h1
+                className="font-display font-normal text-[#1A1714] leading-tight mb-2"
+                style={{ fontSize: "clamp(32px, 4vw, 48px)", letterSpacing: "0.04em" }}
+              >
                 {room.name}
               </h1>
-              <p className="font-dm text-[#7A6E63] italic mb-6">{room.tagline}</p>
+              <p className="font-body text-[#7A6E63] mb-4" style={{ fontStyle: "italic" }}>{room.tagline}</p>
+
+              {/* Pricing */}
+              <div className="mb-6 pb-6 border-b border-[#F0E8DE]">
+                <p className="font-body text-[#1A1714]" style={{ fontSize: "17px", fontWeight: 400 }}>
+                  From {room.priceNight} / night
+                </p>
+                <p
+                  className="font-ui uppercase text-[#7A6E63] mt-1"
+                  style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.18em" }}
+                >
+                  Monthly from {room.priceMonthly}
+                </p>
+              </div>
 
               <div className="space-y-3 mb-8">
                 {room.highlights.map((h) => (
                   <div key={h} className="flex items-start gap-3">
-                    <CheckCircle2
-                      size={15}
-                      className="text-[#BFA06A] mt-0.5 shrink-0"
-                      strokeWidth={1.5}
-                    />
-                    <span className="font-dm text-sm text-[#2C2820]">{h}</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#BFA06A] mt-2 shrink-0" />
+                    <span className="font-body text-sm text-[#2C2820]">{h}</span>
                   </div>
                 ))}
               </div>
@@ -125,22 +145,22 @@ export default function RoomDetailPage({ params }: Props) {
                   href={`${WA_LINK}%20-%20${encodeURIComponent(room.name)}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 w-full bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium py-4 transition-all duration-200"
+                  className="flex items-center justify-center gap-2 w-full bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] py-4 transition-all duration-200"
                 >
                   <MessageCircle size={17} />
-                  Enquire on WhatsApp
+                  Book on WhatsApp
                 </a>
                 <a
                   href="tel:08007799365"
-                  className="flex items-center justify-center gap-2 w-full border border-[#1A1714] text-[#1A1714] hover:bg-[#1A1714] hover:text-white font-dm py-4 transition-all duration-200"
+                  className="flex items-center justify-center gap-2 w-full border border-[#1A1714] text-[#1A1714] hover:bg-[#1A1714] hover:text-white font-ui uppercase tracking-[0.15em] text-[11px] py-4 transition-all duration-200"
                 >
                   <Phone size={17} />
                   Call 080077 99365
                 </a>
               </div>
 
-              <p className="font-dm text-xs text-[#7A6E63] text-center mt-4">
-                4.4★ Google · Ladies-only · 5 min from EON IT Park
+              <p className="font-body text-xs text-[#7A6E63] text-center mt-4" style={{ fontStyle: "italic" }}>
+                4.4 out of 5 on Google — 5 min from EON IT Park
               </p>
             </div>
           </div>
@@ -152,26 +172,35 @@ export default function RoomDetailPage({ params }: Props) {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="grid lg:grid-cols-2 gap-16">
             <SectionReveal>
-              <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-4"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+              >
                 About This Room
               </p>
-              <h2 className="font-cormorant text-3xl font-normal text-[#1A1714] mb-5">
+              <h2
+                className="font-display font-normal text-[#1A1714] mb-5"
+                style={{ fontSize: "clamp(28px, 3vw, 36px)", letterSpacing: "0.06em" }}
+              >
                 {room.name}
               </h2>
-              <p className="font-dm text-[#7A6E63] leading-relaxed text-[15px]">
+              <p className="font-body text-[#7A6E63] leading-relaxed" style={{ fontSize: "15px" }}>
                 {room.description}
               </p>
             </SectionReveal>
 
             <SectionReveal delay={0.15}>
-              <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
-                What&apos;s Included
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-4"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+              >
+                What is Included
               </p>
               <ul className="space-y-3">
                 {room.features.map((f) => (
                   <li key={f} className="flex items-start gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#BFA06A] mt-2 shrink-0" />
-                    <span className="font-dm text-sm text-[#2C2820]">{f}</span>
+                    <span className="font-body text-sm text-[#2C2820]">{f}</span>
                   </li>
                 ))}
               </ul>
@@ -188,16 +217,22 @@ export default function RoomDetailPage({ params }: Props) {
           <SectionReveal>
             <div className="flex items-end justify-between mb-10">
               <div>
-                <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
+                <p
+                  className="font-ui uppercase text-[#BFA06A] mb-3"
+                  style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+                >
                   Explore More
                 </p>
-                <h2 className="font-cormorant text-3xl font-normal text-[#1A1714]">
+                <h2
+                  className="font-display font-normal text-[#1A1714]"
+                  style={{ fontSize: "clamp(28px, 3vw, 36px)", letterSpacing: "0.06em" }}
+                >
                   Other rooms at Urban Nest
                 </h2>
               </div>
               <Link
                 href="/rooms"
-                className="hidden sm:inline-flex items-center gap-2 font-dm text-sm text-[#7A6E63] hover:text-[#1A1714] transition-colors group"
+                className="hidden sm:inline-flex items-center gap-2 font-ui text-sm text-[#7A6E63] hover:text-[#1A1714] transition-colors group tracking-[0.08em]"
               >
                 All rooms
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />

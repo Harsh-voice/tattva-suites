@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const WA_LINK =
-  "https://wa.me/918007799365?text=Hi%2C%20I'm%20interested%20in%20a%20room%20at%20Urban%20Nest";
+  "https://wa.me/918007799365?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Urban%20Nest.";
 
 export default function WhatsAppFloat() {
   const [visible, setVisible] = useState(false);
@@ -21,7 +21,7 @@ export default function WhatsAppFloat() {
           initial={{ scale: 0, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           exit={{ scale: 0, opacity: 0 }}
-          transition={{ type: "spring", stiffness: 260, damping: 20 }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
           className="fixed bottom-6 left-6 z-50"
         >
           {/* Pulse rings */}

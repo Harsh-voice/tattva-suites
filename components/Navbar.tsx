@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X, Phone } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const NAV_LINKS = [
@@ -13,8 +13,8 @@ const NAV_LINKS = [
   { href: "/contact", label: "Contact" },
 ];
 
-const WA_LINK =
-  "https://wa.me/918007799365?text=Hi%2C%20I'm%20interested%20in%20a%20room%20at%20Urban%20Nest";
+const WA_BOOK =
+  "https://wa.me/918007799365?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Urban%20Nest.";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -38,18 +38,19 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex flex-col leading-none group">
           <span
-            className={`font-cormorant text-2xl font-normal tracking-wide transition-colors duration-300 ${
+            className={`font-display text-2xl font-normal tracking-wide transition-colors duration-300 ${
               scrolled ? "text-[#1A1714]" : "text-white"
             }`}
+            style={{ letterSpacing: "0.04em" }}
           >
             Urban Nest
           </span>
           <span
-            className={`font-dm text-[10px] tracking-[0.22em] uppercase transition-colors duration-300 ${
+            className={`font-ui text-[10px] tracking-[0.22em] uppercase transition-colors duration-300 ${
               scrolled ? "text-[#BFA06A]" : "text-[#D4B88A]"
             }`}
           >
-            Premium Ladies PG · Kharadi
+            Boutique Hotel · Kharadi
           </span>
         </Link>
 
@@ -59,7 +60,7 @@ export default function Navbar() {
             <Link
               key={href}
               href={href}
-              className={`font-dm text-sm tracking-wide transition-colors duration-200 hover:text-[#BFA06A] ${
+              className={`font-ui text-[12px] tracking-[0.15em] uppercase transition-colors duration-200 hover:text-[#BFA06A] ${
                 scrolled ? "text-[#2C2820]" : "text-white/85"
               }`}
             >
@@ -72,20 +73,20 @@ export default function Navbar() {
         <div className="hidden lg:flex items-center gap-4">
           <a
             href="tel:08007799365"
-            className={`flex items-center gap-1.5 font-dm text-sm transition-colors duration-200 hover:text-[#BFA06A] ${
+            className={`font-ui text-[12px] tracking-[0.12em] transition-colors duration-200 hover:text-[#BFA06A] ${
               scrolled ? "text-[#7A6E63]" : "text-white/70"
             }`}
           >
-            <Phone size={14} strokeWidth={1.5} />
             080077 99365
           </a>
           <a
-            href={WA_LINK}
+            href={WA_BOOK}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm text-sm font-medium px-5 py-2.5 transition-all duration-200 hover:shadow-md active:scale-95"
+            className="bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] transition-all duration-200"
+            style={{ padding: "10px 24px", borderRadius: 0 }}
           >
-            Enquire Now
+            Book Now
           </a>
         </div>
 
@@ -117,7 +118,8 @@ export default function Navbar() {
                   key={href}
                   href={href}
                   onClick={() => setMobileOpen(false)}
-                  className="font-cormorant text-2xl text-[#2C2820] py-3 border-b border-[#F5EFE6] last:border-0 hover:text-[#BFA06A] transition-colors"
+                  className="font-display text-2xl text-[#2C2820] py-3 border-b border-[#F5EFE6] last:border-0 hover:text-[#BFA06A] transition-colors"
+                  style={{ letterSpacing: "0.04em" }}
                 >
                   {label}
                 </Link>
@@ -125,18 +127,18 @@ export default function Navbar() {
               <div className="pt-6 flex flex-col gap-3">
                 <a
                   href="tel:08007799365"
-                  className="flex items-center gap-2 font-dm text-sm text-[#7A6E63]"
+                  className="font-ui text-sm text-[#7A6E63] tracking-[0.12em]"
                 >
-                  <Phone size={14} strokeWidth={1.5} />
                   080077 99365
                 </a>
                 <a
-                  href={WA_LINK}
+                  href={WA_BOOK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#BFA06A] text-[#1A1714] font-dm font-medium text-sm px-5 py-3.5 text-center"
+                  className="bg-[#BFA06A] text-[#1A1714] font-ui font-medium text-[11px] uppercase tracking-[0.18em] px-5 py-3.5 text-center"
+                  style={{ borderRadius: 0 }}
                 >
-                  Enquire on WhatsApp
+                  Book Now
                 </a>
               </div>
             </nav>

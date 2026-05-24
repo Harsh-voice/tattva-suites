@@ -5,13 +5,19 @@ import TrustBar from "@/components/TrustBar";
 import SectionReveal from "@/components/SectionReveal";
 
 export const metadata: Metadata = {
-  title: "Amenities",
+  title: "Hotel Amenities",
   description:
-    "Full amenities at Urban Nest — split AC, high-speed Wi-Fi, 24/7 CCTV, smart locks, daily housekeeping, equipped kitchen, private balconies and more.",
+    "Urban Nest hotel amenities — split AC, high-speed Wi-Fi, 24/7 CCTV, smart locks, daily housekeeping, room service, equipped kitchen, private balconies. Kharadi, Pune.",
+  keywords: [
+    "boutique hotel Kharadi amenities",
+    "service apartments Kharadi",
+    "hotel near EON IT Park",
+    "corporate stay Kharadi",
+  ],
 };
 
 const WA_LINK =
-  "https://wa.me/918007799365?text=Hi%2C%20I'm%20interested%20in%20a%20room%20at%20Urban%20Nest";
+  "https://wa.me/918007799365?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Urban%20Nest.";
 
 const CATEGORIES = [
   {
@@ -21,7 +27,7 @@ const CATEGORIES = [
       {
         Icon: Wifi,
         label: "High-Speed Wi-Fi",
-        desc: "Dedicated router per flat — 100 Mbps fibre, not shared building bandwidth. No buffering, no throttling.",
+        desc: "Dedicated router per unit — 100 Mbps fibre, not shared building bandwidth. No buffering, no throttling.",
       },
       {
         Icon: Zap,
@@ -37,22 +43,43 @@ const CATEGORIES = [
       {
         Icon: Wind,
         label: "Split AC",
-        desc: "Energy-efficient inverter ACs in every bedroom — not just a ceiling fan with an 'AC available' label.",
+        desc: "Energy-efficient inverter ACs in every room — not just common areas.",
       },
       {
         Icon: Sparkles,
         label: "Daily Housekeeping",
-        desc: "Professional cleaning 6 days a week — rooms and common areas. Fresh linen change included.",
+        desc: "Professional cleaning every morning. Fresh linen and towels included.",
       },
       {
         Icon: UtensilsCrossed,
         label: "Equipped Kitchen",
-        desc: "Hob, chimney, refrigerator, and cookware in all suites. Meal prep without the mess.",
+        desc: "Hob, chimney, refrigerator, and cookware in all suites. Meal prep without leaving the property.",
       },
       {
         Icon: Sun,
         label: "Private Balconies",
-        desc: "Available on King Room and Deluxe Room — your own outdoor space for morning coffee or an evening call.",
+        desc: "Available on Signature King and Deluxe Balcony rooms — your own outdoor space.",
+      },
+    ],
+  },
+  {
+    id: "services",
+    label: "Hotel Services",
+    items: [
+      {
+        Icon: UtensilsCrossed,
+        label: "Room Service",
+        desc: "Available 7am to 11pm. Meals and beverages delivered to your room.",
+      },
+      {
+        Icon: Sparkles,
+        label: "In-Room Dining",
+        desc: "Curated menu served in your suite or room. Order through reception.",
+      },
+      {
+        Icon: Layers,
+        label: "Laundry Service",
+        desc: "Same-day laundry and dry cleaning with in-room pickup and delivery.",
       },
     ],
   },
@@ -62,18 +89,18 @@ const CATEGORIES = [
     items: [
       {
         Icon: Camera,
-        label: "24/7 CCTV",
-        desc: "Full-property surveillance — entrance, corridors, parking, and compound. Footage retained for 30 days.",
+        label: "24-Hour CCTV",
+        desc: "Full-property surveillance — entrance, corridors, parking, compound. Footage retained for 30 days.",
       },
       {
         Icon: Lock,
         label: "Smart Door Locks",
-        desc: "Keypad entry on all flat doors — no key to lose, no lock to pick. You control your own access code.",
+        desc: "Keypad entry on all room doors. No key to lose, no lock to pick.",
       },
       {
         Icon: Shield,
-        label: "Ladies-Only Property",
-        desc: "The entire building is exclusively for women — enforced by lease and building design. Not a policy on paper.",
+        label: "24-Hour Reception",
+        desc: "Staffed front desk at all hours. Always someone to assist.",
       },
     ],
   },
@@ -82,14 +109,9 @@ const CATEGORIES = [
     label: "Lifestyle",
     items: [
       {
-        Icon: Layers,
-        label: "Laundry Service",
-        desc: "On-site washer/dryer access. Ironing board available in each flat. No hunt for a dhobi on Sundays.",
-      },
-      {
         Icon: Car,
         label: "Two-Wheeler Parking",
-        desc: "Covered, secured two-wheeler parking within the compound. Not the street.",
+        desc: "Covered, secured two-wheeler parking within the compound.",
       },
     ],
   },
@@ -110,19 +132,24 @@ export default function AmenitiesPage() {
         <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="grid lg:grid-cols-2 gap-10 items-end">
             <div>
-              <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-6"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.28em" }}
+              >
                 Amenities
               </p>
-              <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92]">
+              <h1
+                className="font-display font-normal text-white leading-[0.92]"
+                style={{ fontSize: "clamp(52px, 8vw, 88px)", letterSpacing: "0.04em" }}
+              >
                 Everything
                 <br />
-                <em className="text-[#BFA06A] not-italic">included.</em>
+                <em style={{ color: "#BFA06A", fontStyle: "italic", fontFamily: "var(--font-body)" }}>included.</em>
               </h1>
             </div>
-            <p className="font-dm text-base text-white/45 max-w-md">
-              No à-la-carte fees. No &ldquo;Wi-Fi available on request.&rdquo; Every
-              amenity listed here is standard — already in your room when you
-              move in.
+            <p className="font-body text-white/45 max-w-md">
+              No additional fees. No amenities available on request only. Every service
+              listed here is standard — operating when you arrive.
             </p>
           </div>
         </div>
@@ -130,7 +157,6 @@ export default function AmenitiesPage() {
 
       <TrustBar />
 
-      {/* Amenity Categories */}
       {CATEGORIES.map(({ id, label, items }, catIndex) => (
         <section
           key={id}
@@ -138,10 +164,16 @@ export default function AmenitiesPage() {
         >
           <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
             <SectionReveal>
-              <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-2">
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-2"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+              >
                 {String(catIndex + 1).padStart(2, "0")}
               </p>
-              <h2 className="font-cormorant text-4xl font-normal text-[#1A1714] mb-12">
+              <h2
+                className="font-display font-normal text-[#1A1714] mb-12"
+                style={{ fontSize: "clamp(28px, 3vw, 40px)", letterSpacing: "0.06em" }}
+              >
                 {label}
               </h2>
             </SectionReveal>
@@ -161,10 +193,13 @@ export default function AmenitiesPage() {
                         />
                       </div>
                       <div>
-                        <h3 className="font-cormorant text-xl font-normal text-[#1A1714] mb-2">
+                        <h3
+                          className="font-display font-normal text-[#1A1714] mb-2"
+                          style={{ fontSize: "20px", letterSpacing: "0.04em" }}
+                        >
                           {itemLabel}
                         </h3>
-                        <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">
+                        <p className="font-body text-sm text-[#7A6E63] leading-relaxed">
                           {desc}
                         </p>
                       </div>
@@ -183,10 +218,16 @@ export default function AmenitiesPage() {
           <SectionReveal>
             <div className="grid lg:grid-cols-2 gap-10 items-center">
               <div>
-                <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
+                <p
+                  className="font-ui uppercase text-[#BFA06A] mb-4"
+                  style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+                >
                   Ready?
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-white leading-tight">
+                <h2
+                  className="font-display font-normal text-white leading-tight"
+                  style={{ fontSize: "clamp(28px, 4vw, 48px)", letterSpacing: "0.06em" }}
+                >
                   All of this — one address in Kharadi.
                 </h2>
               </div>
@@ -195,14 +236,14 @@ export default function AmenitiesPage() {
                   href={WA_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-7 py-4 transition-all duration-200"
+                  className="flex items-center justify-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] px-7 py-4 transition-all duration-200"
                 >
                   <MessageCircle size={17} />
-                  Enquire on WhatsApp
+                  Book on WhatsApp
                 </a>
                 <Link
                   href="/rooms"
-                  className="flex items-center justify-center gap-2 border border-[#2C2820] hover:border-[#BFA06A] text-white/60 hover:text-white font-dm px-7 py-4 transition-all duration-200"
+                  className="flex items-center justify-center gap-2 border border-[#2C2820] hover:border-[#BFA06A] text-white/60 hover:text-white font-ui uppercase tracking-[0.15em] text-[11px] px-7 py-4 transition-all duration-200"
                 >
                   View Rooms
                 </Link>

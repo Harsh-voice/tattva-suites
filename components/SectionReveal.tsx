@@ -22,8 +22,8 @@ export default function SectionReveal({
   const variants = {
     hidden: {
       opacity: 0,
-      y: direction === "up" ? 28 : 0,
-      x: direction === "left" ? -28 : direction === "right" ? 28 : 0,
+      y: direction === "up" ? 20 : 0,
+      x: direction === "left" ? -20 : direction === "right" ? 20 : 0,
     },
     visible: {
       opacity: 1,
@@ -38,7 +38,7 @@ export default function SectionReveal({
       initial="hidden"
       animate={inView ? "visible" : "hidden"}
       variants={variants}
-      transition={{ duration: 0.65, delay, ease: [0.25, 0.1, 0.25, 1] }}
+      transition={{ duration: 0.5, delay, ease: "easeOut" }}
       className={className}
     >
       {children}

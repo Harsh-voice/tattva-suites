@@ -1,15 +1,15 @@
 const STATS = [
   {
     value: "4.4",
-    suffix: "★",
+    suffix: " / 5",
     label: "Google Rating",
     sub: "Verified reviews",
   },
   {
-    value: "100%",
-    suffix: "",
-    label: "Ladies Only",
-    sub: "Exclusively for women",
+    value: "19",
+    suffix: "+",
+    label: "Serviced Units",
+    sub: "Suites and rooms",
   },
   {
     value: "5",
@@ -20,8 +20,8 @@ const STATS = [
   {
     value: "24",
     suffix: "/7",
-    label: "Security",
-    sub: "CCTV & smart locks",
+    label: "Reception",
+    sub: "Always available",
   },
 ];
 
@@ -45,7 +45,6 @@ export default function TrustBar({ dark = false }: Props) {
               key={label}
               className="relative flex flex-col items-center text-center px-4 lg:px-8"
             >
-              {/* Vertical gold divider — right side on all but last */}
               {idx < STATS.length - 1 && (
                 <div
                   className="absolute right-0 top-1/2 -translate-y-1/2 hidden lg:block"
@@ -58,26 +57,24 @@ export default function TrustBar({ dark = false }: Props) {
                   }}
                 />
               )}
-              {/* Big number */}
               <p
-                className="font-number leading-none mb-2"
+                className="font-display leading-none mb-2"
                 style={{
                   fontSize: "44px",
                   color: "#BFA06A",
-                  fontWeight: 300,
-                  letterSpacing: "-0.02em",
+                  fontWeight: 400,
+                  letterSpacing: "0.04em",
                 }}
               >
                 {value}
                 {suffix && (
-                  <span className="font-number" style={{ fontSize: "22px", color: "#BFA06A", fontWeight: 300 }}>
+                  <span className="font-display" style={{ fontSize: "22px", color: "#BFA06A", fontWeight: 400 }}>
                     {suffix}
                   </span>
                 )}
               </p>
-              {/* Label */}
               <p
-                className="font-dm uppercase tracking-[0.22em]"
+                className="font-ui uppercase tracking-[0.22em]"
                 style={{
                   fontSize: "9px",
                   color: dark ? "rgba(255,255,255,0.45)" : "rgba(26,23,20,0.55)",
@@ -87,13 +84,13 @@ export default function TrustBar({ dark = false }: Props) {
               >
                 {label}
               </p>
-              {/* Sub */}
               <p
-                className="font-dm"
+                className="font-body"
                 style={{
                   fontSize: "11px",
                   color: dark ? "rgba(255,255,255,0.22)" : "rgba(44,40,32,0.38)",
-                  fontWeight: 300,
+                  fontWeight: 400,
+                  fontStyle: "italic",
                 }}
               >
                 {sub}

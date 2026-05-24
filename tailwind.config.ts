@@ -20,9 +20,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        cormorant: ["var(--font-cormorant)", "Georgia", "serif"],
-        dm: ["var(--font-dm)", "system-ui", "sans-serif"],
-        number: ["var(--font-number)", "Georgia", "serif"],
+        display: ["var(--font-display)", "serif"],
+        body: ["var(--font-body)", "serif"],
+        ui: ["var(--font-ui)", "sans-serif"],
       },
       maxWidth: {
         container: "1200px",

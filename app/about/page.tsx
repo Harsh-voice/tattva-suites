@@ -1,38 +1,44 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, MessageCircle, CheckCircle2 } from "lucide-react";
+import { MessageCircle, ArrowRight } from "lucide-react";
 import TrustBar from "@/components/TrustBar";
 import SectionReveal from "@/components/SectionReveal";
 
 export const metadata: Metadata = {
   title: "About Urban Nest",
   description:
-    "Urban Nest is a premium ladies-only PG in Kharadi, Pune — built for working women in the EON IT Park and WTC corridor.",
+    "Urban Nest is a boutique hotel and serviced apartments in Kharadi, Pune — built for professionals in the EON IT Park and WTC corridor who want hotel service with residential comfort.",
+  keywords: [
+    "boutique hotel Kharadi Pune",
+    "service apartments Kharadi",
+    "corporate stay Kharadi",
+    "hotel near EON IT Park",
+  ],
 };
 
 const WA_LINK =
-  "https://wa.me/918007799365?text=Hi%2C%20I'm%20interested%20in%20a%20room%20at%20Urban%20Nest";
+  "https://wa.me/918007799365?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Urban%20Nest.";
 
-const VALUES = [
+const PRINCIPLES = [
   {
     num: "01",
-    title: "Privacy as a baseline",
-    body: "Every occupant gets a private, lockable bedroom. Shared living spaces are designed to feel like home — not a hostel corridor.",
+    title: "Hotel service, residential form",
+    body: "Daily housekeeping, room service, and 24-hour reception — in a space that is private, furnished, and stays yours for as long as you need it. We do not ask you to choose between a hotel room and an apartment.",
   },
   {
     num: "02",
     title: "No hidden costs",
-    body: "AC, housekeeping, Wi-Fi, power backup — all included. The rent you see is the rent you pay. No maintenance surprises at month-end.",
+    body: "AC, housekeeping, Wi-Fi, power backup, and room service are all included. The rate you see is the rate you pay. No maintenance surprises, no seasonal surcharges.",
   },
   {
     num: "03",
-    title: "Safety is structural",
-    body: "24-hour CCTV, smart door locks, ladies-only occupancy by policy — not just a notice on the wall. The building is designed around it.",
+    title: "Location above everything",
+    body: "5 minutes to EON IT Park, 6 minutes to WTC Kharadi. We selected this address specifically so your commute does not become the reason your evenings disappear.",
   },
   {
     num: "04",
-    title: "Location over everything",
-    body: "5 minutes to EON IT Park, 6 to WTC. We picked the plot specifically so your commute never becomes the reason your evenings disappear.",
+    title: "Designed for extended stays",
+    body: "Our rooms and suites are built to live in, not just sleep in. Wardrobe space, study zones, kitchen access in suites, and the kind of internet that actually works for a video call at 9pm.",
   },
 ];
 
@@ -49,16 +55,22 @@ export default function AboutPage() {
           }}
         />
         <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10">
-          <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
+          <p
+            className="font-ui uppercase text-[#BFA06A] mb-6"
+            style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.28em" }}
+          >
             About
           </p>
-          <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92] max-w-3xl mb-8">
-            We built what we wished existed.
+          <h1
+            className="font-display font-normal text-white leading-[0.92] max-w-3xl mb-8"
+            style={{ fontSize: "clamp(52px, 8vw, 88px)", letterSpacing: "0.04em" }}
+          >
+            A hotel built for the Kharadi corridor.
           </h1>
-          <p className="font-dm text-base text-white/50 max-w-xl leading-relaxed">
-            Urban Nest is a premium ladies-only PG in Kharadi — created for
-            working women who want to live well, not just survive their
-            accommodation.
+          <p className="font-body text-white/50 max-w-xl leading-relaxed">
+            Urban Nest is a boutique hotel and serviced apartments property in Kharadi, Pune —
+            designed for corporate travelers and working professionals who want more than
+            a standard room.
           </p>
         </div>
       </section>
@@ -71,30 +83,35 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-[1fr_1px_1fr] gap-0 lg:gap-16">
             <SectionReveal direction="left">
               <div className="lg:pr-16">
-                <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
+                <p
+                  className="font-ui uppercase text-[#BFA06A] mb-5"
+                  style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+                >
                   The Story
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-[42px] font-normal text-[#1A1714] leading-tight mb-8">
-                  Kharadi&apos;s IT corridor has the best jobs in Pune. The
-                  accommodation didn&apos;t match.
+                <h2
+                  className="font-display font-normal text-[#1A1714] leading-tight mb-8"
+                  style={{ fontSize: "clamp(32px, 4vw, 48px)", letterSpacing: "0.06em" }}
+                >
+                  Kharadi has the best offices in Pune. The accommodation did not match.
                 </h2>
-                <div className="space-y-5 font-dm text-[#7A6E63] leading-relaxed">
+                <div className="space-y-5 font-body text-[#7A6E63] leading-relaxed">
                   <p>
-                    EON IT Park employs tens of thousands of professionals. WTC
-                    Kharadi is one of Pune&apos;s most prestigious commercial
-                    addresses. And yet, the women working there were choosing
-                    between overpriced apartments they couldn&apos;t afford alone
-                    and PGs that treated comfort as optional.
+                    EON IT Park employs tens of thousands of professionals.
+                    WTC Kharadi is one of Pune&apos;s most prestigious commercial addresses.
+                    And yet, the professionals working there were forced to choose between
+                    overpriced apartments and stays that treated comfort as optional.
                   </p>
                   <p>
-                    Urban Nest was built to close that gap. A building designed
-                    from the ground up for women professionals — private rooms,
-                    real furnishings, working internet, and a location that
-                    actually makes your daily life easier.
+                    Urban Nest was built to close that gap. A boutique hotel and serviced
+                    apartments property designed from the ground up for extended corporate
+                    stays — private rooms, full hotel services, working internet, and a
+                    location that actually makes your daily life easier.
                   </p>
                   <p>
-                    Not a hostel with a new coat of paint. An address you&apos;re
-                    comfortable giving out.
+                    Not a converted building with a new name. A purpose-designed property
+                    with a front desk, daily housekeeping, room service, and an address
+                    you hand to clients without hesitation.
                   </p>
                 </div>
               </div>
@@ -104,26 +121,32 @@ export default function AboutPage() {
 
             <SectionReveal direction="right" delay={0.15}>
               <div className="mt-12 lg:mt-0 lg:pl-16">
-                <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
+                <p
+                  className="font-ui uppercase text-[#BFA06A] mb-5"
+                  style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+                >
                   By the numbers
                 </p>
                 <div className="space-y-0">
                   {[
-                    { value: "19", label: "Premium furnished units" },
-                    { value: "4", label: "Room types — 3BHK to Deluxe" },
-                    { value: "4.4★", label: "Google rating" },
+                    { value: "19", label: "Serviced units" },
+                    { value: "4", label: "Room types" },
+                    { value: "4.4 / 5", label: "Google rating" },
                     { value: "5 min", label: "From EON IT Park" },
-                    { value: "24/7", label: "CCTV & smart locks" },
-                    { value: "6×", label: "Housekeeping per week" },
+                    { value: "24/7", label: "Reception and security" },
+                    { value: "Daily", label: "Housekeeping" },
                   ].map(({ value, label }) => (
                     <div
                       key={label}
                       className="flex items-center justify-between py-5 border-b border-[#F0E8DE] last:border-0"
                     >
-                      <span className="font-dm text-sm text-[#7A6E63]">
+                      <span className="font-body text-sm text-[#7A6E63]">
                         {label}
                       </span>
-                      <span className="font-cormorant text-2xl font-normal text-[#BFA06A]">
+                      <span
+                        className="font-display font-normal text-[#BFA06A]"
+                        style={{ fontSize: "24px", letterSpacing: "0.04em" }}
+                      >
                         {value}
                       </span>
                     </div>
@@ -135,29 +158,41 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Values */}
+      {/* Principles */}
       <section className="py-24 lg:py-32 bg-[#F5EFE6]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <SectionReveal>
-            <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
+            <p
+              className="font-ui uppercase text-[#BFA06A] mb-4"
+              style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+            >
               Our Principles
             </p>
-            <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-14 max-w-xl">
-              Four things we won&apos;t compromise on.
+            <h2
+              className="font-display font-normal text-[#1A1714] leading-tight mb-14 max-w-xl"
+              style={{ fontSize: "clamp(32px, 4vw, 52px)", letterSpacing: "0.06em" }}
+            >
+              Four things we do not compromise on.
             </h2>
           </SectionReveal>
 
           <div className="grid md:grid-cols-2 gap-px bg-[#E8DDD0]">
-            {VALUES.map(({ num, title, body }, i) => (
+            {PRINCIPLES.map(({ num, title, body }, i) => (
               <SectionReveal key={num} delay={i * 0.1}>
                 <div className="bg-[#F5EFE6] p-8 lg:p-10">
-                  <span className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4 block">
+                  <span
+                    className="font-ui uppercase text-[#BFA06A] mb-4 block"
+                    style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+                  >
                     {num}
                   </span>
-                  <h3 className="font-cormorant text-2xl font-normal text-[#1A1714] mb-3">
+                  <h3
+                    className="font-display font-normal text-[#1A1714] mb-3"
+                    style={{ fontSize: "22px", letterSpacing: "0.04em" }}
+                  >
                     {title}
                   </h3>
-                  <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">
+                  <p className="font-body text-sm text-[#7A6E63] leading-relaxed">
                     {body}
                   </p>
                 </div>
@@ -172,30 +207,32 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <SectionReveal>
-              <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-5"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+              >
                 The Difference
               </p>
-              <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-8">
-                The kind of PG your parents won&apos;t worry about.
+              <h2
+                className="font-display font-normal text-[#1A1714] leading-tight mb-8"
+                style={{ fontSize: "clamp(32px, 4vw, 52px)", letterSpacing: "0.06em" }}
+              >
+                Hotel service. Your own room.
               </h2>
               <ul className="space-y-4">
                 {[
-                  "Private bedroom with a lock — no shared sleeping",
-                  "Dedicated high-speed Wi-Fi per flat, not shared building bandwidth",
-                  "Split AC in every bedroom — not just the common area",
+                  "Private room with a lock — not shared sleeping quarters",
+                  "Dedicated high-speed Wi-Fi per unit, not shared building bandwidth",
+                  "Split AC in every room — not just the corridor",
                   "Smart door locks, no physical key to lose",
-                  "Ladies-only building — enforced by design",
-                  "Daily housekeeping, 6 days a week",
-                  "Power backup for essentials",
+                  "Daily housekeeping as standard",
+                  "Room service available 7am to 11pm",
+                  "24-hour reception — always staffed",
                   "5 minutes from EON IT Park",
                 ].map((point) => (
                   <li key={point} className="flex items-start gap-3">
-                    <CheckCircle2
-                      size={16}
-                      className="text-[#BFA06A] mt-0.5 shrink-0"
-                      strokeWidth={1.5}
-                    />
-                    <span className="font-dm text-sm text-[#2C2820]">{point}</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#BFA06A] mt-2.5 shrink-0" />
+                    <span className="font-body text-sm text-[#2C2820]">{point}</span>
                   </li>
                 ))}
               </ul>
@@ -203,15 +240,21 @@ export default function AboutPage() {
 
             <SectionReveal direction="right" delay={0.15}>
               <div className="bg-[#1A1714] p-10">
-                <p className="font-dm text-[10px] tracking-[0.22em] uppercase text-[#BFA06A] mb-6">
+                <p
+                  className="font-ui uppercase text-[#BFA06A] mb-6"
+                  style={{ fontSize: "10px", fontWeight: 300, letterSpacing: "0.22em" }}
+                >
                   Our address
                 </p>
-                <p className="font-cormorant text-3xl text-white font-medium leading-snug mb-5">
+                <p
+                  className="font-display text-white font-normal leading-snug mb-5"
+                  style={{ fontSize: "28px", letterSpacing: "0.04em" }}
+                >
                   Plot 16, Durvankur Society,
                   <br />
                   Ashoka Nagar
                 </p>
-                <p className="font-dm text-sm text-white/40 mb-8">
+                <p className="font-body text-white/40 mb-8" style={{ fontStyle: "italic" }}>
                   Near Shell Petrol Pump,
                   <br />
                   Mundwa-Kharadi Road,
@@ -222,7 +265,7 @@ export default function AboutPage() {
                   href={WA_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-6 py-3 transition-all duration-200 w-full justify-center"
+                  className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] px-6 py-3 transition-all duration-200 w-full justify-center"
                 >
                   <MessageCircle size={16} />
                   Schedule a Visit
@@ -238,11 +281,14 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 flex flex-col lg:flex-row items-center justify-between gap-8">
           <SectionReveal>
             <div>
-              <p className="font-cormorant text-3xl font-normal text-[#1A1714] mb-2">
+              <p
+                className="font-display font-normal text-[#1A1714] mb-2"
+                style={{ fontSize: "28px", letterSpacing: "0.04em" }}
+              >
                 Interested in a room?
               </p>
-              <p className="font-dm text-sm text-[#7A6E63]">
-                4.4★ Google rating · Ladies-only · Kharadi
+              <p className="font-body text-sm text-[#7A6E63]" style={{ fontStyle: "italic" }}>
+                4.4 out of 5 on Google — Kharadi, Pune
               </p>
             </div>
           </SectionReveal>
@@ -252,14 +298,14 @@ export default function AboutPage() {
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-6 py-3 transition-all duration-200"
+                className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] px-6 py-3 transition-all duration-200"
               >
                 <MessageCircle size={16} />
-                Enquire on WhatsApp
+                Book on WhatsApp
               </a>
               <Link
                 href="/rooms"
-                className="flex items-center gap-2 border border-[#1A1714] text-[#1A1714] hover:bg-[#1A1714] hover:text-white font-dm font-medium px-6 py-3 transition-all duration-200 group"
+                className="flex items-center gap-2 border border-[#1A1714] text-[#1A1714] hover:bg-[#1A1714] hover:text-white font-ui font-medium uppercase tracking-[0.15em] text-[11px] px-6 py-3 transition-all duration-200 group"
               >
                 View Rooms
                 <ArrowRight

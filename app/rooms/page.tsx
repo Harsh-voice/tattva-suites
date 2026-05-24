@@ -1,45 +1,25 @@
 import type { Metadata } from "next";
-import { MessageCircle, CheckCircle2 } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import TrustBar from "@/components/TrustBar";
 import SectionReveal from "@/components/SectionReveal";
 import RoomCard from "@/components/RoomCard";
 import { rooms } from "@/data/rooms";
 
 export const metadata: Metadata = {
-  title: "All Rooms",
+  title: "Rooms & Suites",
   description:
-    "Explore Urban Nest's 4 room types — 3 BHK Suite, 2 BHK Suite, King Room with Balcony, and Deluxe Room with Balcony. Premium ladies PG in Kharadi, Pune.",
+    "Explore Urban Nest's 4 room types — Premier Suite, Executive Suite, Signature King Room, and Deluxe Balcony Room. Boutique hotel and serviced apartments in Kharadi, Pune. From Rs. 2,800 per night.",
+  keywords: [
+    "boutique hotel Kharadi Pune",
+    "service apartments Kharadi",
+    "hotel rooms near EON IT Park",
+    "short stay apartments Pune",
+    "corporate stay Kharadi",
+  ],
 };
 
 const WA_LINK =
-  "https://wa.me/918007799365?text=Hi%2C%20I'm%20interested%20in%20a%20room%20at%20Urban%20Nest";
-
-const FAQ = [
-  {
-    q: "Are all rooms ladies-only?",
-    a: "Yes. Urban Nest is an exclusively ladies-only property — by design and by policy. No exceptions.",
-  },
-  {
-    q: "What is included in the rent?",
-    a: "Split AC, high-speed Wi-Fi, housekeeping 6 days a week, power backup, and 24-hour CCTV security. No hidden charges.",
-  },
-  {
-    q: "Can I see the room before committing?",
-    a: "Absolutely. WhatsApp us and we'll schedule a room tour at your convenience — including virtual video tours for outstation applicants.",
-  },
-  {
-    q: "What is the minimum lease period?",
-    a: "Minimum 3 months. Monthly billing with 1-month notice for exit. No sudden lockouts or arbitrary deductions.",
-  },
-  {
-    q: "Is food or meals provided?",
-    a: "Suites (3 BHK and 2 BHK) include a fully equipped kitchen for self-cooking. We don't operate a mess, which means you're never locked into a subscription you don't use.",
-  },
-  {
-    q: "How close are you to EON IT Park?",
-    a: "2.1 km — approximately 5 minutes by car or 2-wheeler. The Shell Petrol Pump on Mundwa-Kharadi Road is directly beside us.",
-  },
-];
+  "https://wa.me/918007799365?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Urban%20Nest.";
 
 export default function RoomsPage() {
   return (
@@ -56,19 +36,25 @@ export default function RoomsPage() {
         <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="grid lg:grid-cols-2 gap-10 items-end">
             <div>
-              <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
+              <p
+                className="font-ui uppercase text-[#BFA06A] mb-6"
+                style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.28em" }}
+              >
                 Accommodation
               </p>
-              <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92]">
+              <h1
+                className="font-display font-normal text-white leading-[0.92]"
+                style={{ fontSize: "clamp(52px, 8vw, 88px)", letterSpacing: "0.04em" }}
+              >
                 Four rooms.
                 <br />
-                <em className="text-[#BFA06A] not-italic">One standard.</em>
+                <em style={{ color: "#BFA06A", fontStyle: "italic", fontFamily: "var(--font-body)" }}>One standard.</em>
               </h1>
             </div>
             <div className="lg:text-right">
-              <p className="font-dm text-base text-white/45 max-w-md ml-auto">
-                From a private Deluxe room with balcony to a full 3 BHK suite —
-                every option is furnished, secured, and 5 minutes from EON IT
+              <p className="font-body text-white/45 max-w-md ml-auto">
+                From a private Deluxe Balcony Room to a fully furnished Premier Suite —
+                every option is serviced daily, staffed 24 hours, and 5 minutes from EON IT
                 Park.
               </p>
             </div>
@@ -92,19 +78,19 @@ export default function RoomsPage() {
           <SectionReveal delay={0.4}>
             <div className="bg-[#F5EFE6] border border-[#E8DDD0] p-8 lg:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
               <div>
-                <p className="font-cormorant text-2xl font-normal text-[#1A1714] mb-1">
+                <p className="font-display text-2xl font-normal text-[#1A1714] mb-1" style={{ letterSpacing: "0.04em" }}>
                   Not sure which room fits?
                 </p>
-                <p className="font-dm text-sm text-[#7A6E63]">
-                  WhatsApp us and we&apos;ll recommend the best fit based on your
-                  budget, schedule, and preferences.
+                <p className="font-body text-sm text-[#7A6E63]">
+                  Contact us and we will recommend the best option based on your
+                  stay duration, budget, and preferences.
                 </p>
               </div>
               <a
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-6 py-3 transition-all duration-200 whitespace-nowrap shrink-0"
+                className="flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] px-6 py-3 transition-all duration-200 whitespace-nowrap shrink-0"
               >
                 <MessageCircle size={16} />
                 Get a Recommendation
@@ -114,48 +100,52 @@ export default function RoomsPage() {
         </div>
       </section>
 
-      {/* Comparison table */}
+      {/* What is included */}
       <section className="py-24 lg:py-32 bg-[#1A1714]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <SectionReveal>
-            <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
-              At a Glance
+            <p
+              className="font-ui uppercase text-[#BFA06A] mb-4"
+              style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+            >
+              Standard Inclusions
             </p>
-            <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-white leading-tight mb-12">
+            <h2
+              className="font-display font-normal text-white leading-tight mb-12"
+              style={{ fontSize: "clamp(32px, 4vw, 48px)", letterSpacing: "0.06em" }}
+            >
               All rooms include these as standard.
             </h2>
           </SectionReveal>
 
           <div className="grid md:grid-cols-2 gap-px bg-[#2C2820]">
             {[
-              "Private, lockable bedroom",
+              "Private, lockable room",
               "Premium mattress",
               "Wardrobe with mirror",
-              "Study desk & chair",
+              "Study desk and chair",
               "Split AC",
               "High-speed Wi-Fi",
-              "Housekeeping 6 days/week",
-              "24-hour CCTV & smart door lock",
-              "Power backup for essentials",
-              "Ladies-only building",
+              "Daily housekeeping",
+              "24-hour reception",
+              "Room service 7am to 11pm",
+              "24-hour CCTV and smart door lock",
+              "Power backup",
+              "In-room dining available",
             ].map((item, i) => (
               <SectionReveal key={item} delay={Math.floor(i / 2) * 0.08}>
                 <div className="bg-[#1A1714] flex items-center gap-4 px-6 py-5">
-                  <CheckCircle2
-                    size={16}
-                    strokeWidth={1.5}
-                    className="text-[#BFA06A] shrink-0"
-                  />
-                  <span className="font-dm text-sm text-white/70">{item}</span>
+                  <span className="w-1 h-1 rounded-full bg-[#BFA06A] shrink-0" />
+                  <span className="font-body text-white/70" style={{ fontSize: "15px" }}>{item}</span>
                 </div>
               </SectionReveal>
             ))}
           </div>
 
           <SectionReveal delay={0.3}>
-            <p className="font-dm text-xs text-[#7A6E63] mt-6">
-              Suites (3 BHK, 2 BHK) additionally include: equipped kitchen, living
-              & dining area, dedicated router per flat.
+            <p className="font-body text-[#7A6E63] mt-6" style={{ fontSize: "13px", fontStyle: "italic" }}>
+              Suites (Premier, Executive) additionally include: equipped kitchen, living
+              and dining area, dedicated router per unit.
             </p>
           </SectionReveal>
         </div>
@@ -165,22 +155,49 @@ export default function RoomsPage() {
       <section className="py-24 lg:py-32 bg-[#FAF8F4]">
         <div className="max-w-[800px] mx-auto px-6 lg:px-10">
           <SectionReveal>
-            <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
+            <p
+              className="font-ui uppercase text-[#BFA06A] mb-4"
+              style={{ fontSize: "11px", fontWeight: 300, letterSpacing: "0.22em" }}
+            >
               FAQ
             </p>
-            <h2 className="font-cormorant text-4xl font-normal text-[#1A1714] mb-12">
+            <h2
+              className="font-display font-normal text-[#1A1714] mb-12"
+              style={{ fontSize: "clamp(32px, 4vw, 48px)", letterSpacing: "0.06em" }}
+            >
               Questions about our rooms.
             </h2>
           </SectionReveal>
 
           <div className="space-y-0">
-            {FAQ.map(({ q, a }, i) => (
+            {[
+              {
+                q: "What is the minimum stay?",
+                a: "We accommodate both short stays (from 1 night) and extended monthly stays. Monthly packages are available for corporate travelers on long-term assignments.",
+              },
+              {
+                q: "What is included in the rate?",
+                a: "Split AC, high-speed Wi-Fi, daily housekeeping, 24-hour reception, room service (7am to 11pm), and power backup. No hidden charges.",
+              },
+              {
+                q: "Can I arrange a room tour before booking?",
+                a: "Yes. Contact us on WhatsApp and we will schedule an in-person or video walkthrough at your convenience.",
+              },
+              {
+                q: "Do you offer corporate or extended stay rates?",
+                a: "Yes. Monthly rates are available for all room types. Contact us for a custom quote for stays of 30 days or more.",
+              },
+              {
+                q: "How close are you to EON IT Park?",
+                a: "2.1 km — approximately 5 minutes by car or two-wheeler. The Shell Petrol Pump on Mundwa-Kharadi Road is directly beside us.",
+              },
+            ].map(({ q, a }, i) => (
               <SectionReveal key={q} delay={i * 0.08}>
                 <div className="py-6 border-b border-[#F0E8DE] last:border-0">
-                  <p className="font-cormorant text-xl font-normal text-[#1A1714] mb-2">
+                  <p className="font-display text-xl font-normal text-[#1A1714] mb-2" style={{ letterSpacing: "0.04em" }}>
                     {q}
                   </p>
-                  <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">
+                  <p className="font-body text-sm text-[#7A6E63] leading-relaxed">
                     {a}
                   </p>
                 </div>
@@ -190,14 +207,14 @@ export default function RoomsPage() {
 
           <SectionReveal delay={0.5}>
             <div className="mt-12 text-center">
-              <p className="font-dm text-sm text-[#7A6E63] mb-5">
-                Have a question we didn&apos;t answer?
+              <p className="font-body text-sm text-[#7A6E63] mb-5">
+                Have a question we did not answer?
               </p>
               <a
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-dm font-medium px-7 py-3.5 transition-all duration-200"
+                className="inline-flex items-center gap-2 bg-[#BFA06A] hover:bg-[#D4B88A] text-[#1A1714] font-ui font-medium uppercase tracking-[0.18em] text-[11px] px-7 py-3.5 transition-all duration-200"
               >
                 <MessageCircle size={16} />
                 Ask on WhatsApp
