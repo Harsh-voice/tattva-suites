@@ -113,7 +113,7 @@ export default function AmenitiesPage() {
               <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
                 Amenities
               </p>
-              <h1 className="font-cormorant text-5xl lg:text-7xl font-bold text-white leading-[0.92]">
+              <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92]">
                 Everything
                 <br />
                 <em className="text-[#BFA06A] not-italic">included.</em>
@@ -141,7 +141,7 @@ export default function AmenitiesPage() {
               <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-2">
                 {String(catIndex + 1).padStart(2, "0")}
               </p>
-              <h2 className="font-cormorant text-4xl font-bold text-[#1A1714] mb-12">
+              <h2 className="font-cormorant text-4xl font-normal text-[#1A1714] mb-12">
                 {label}
               </h2>
             </SectionReveal>
@@ -161,7 +161,7 @@ export default function AmenitiesPage() {
                         />
                       </div>
                       <div>
-                        <h3 className="font-cormorant text-xl font-bold text-[#1A1714] mb-2">
+                        <h3 className="font-cormorant text-xl font-normal text-[#1A1714] mb-2">
                           {itemLabel}
                         </h3>
                         <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">
@@ -186,7 +186,7 @@ export default function AmenitiesPage() {
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
                   Ready?
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-white leading-tight">
+                <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-white leading-tight">
                   All of this — one address in Kharadi.
                 </h2>
               </div>

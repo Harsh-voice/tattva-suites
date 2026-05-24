@@ -75,7 +75,7 @@ export default function RoomDetailPage({ params }: Props) {
                   {room.badge}
                 </span>
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-cormorant text-[120px] text-white/[0.04] font-bold select-none leading-none">
+                  <span className="font-cormorant text-[120px] text-white/[0.04] font-normal select-none leading-none">
                     {room.heroPlaceholder.toUpperCase()}
                   </span>
                 </div>
@@ -102,7 +102,7 @@ export default function RoomDetailPage({ params }: Props) {
               <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
                 Premium · Kharadi, Pune
               </p>
-              <h1 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-2">
+              <h1 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-2">
                 {room.name}
               </h1>
               <p className="font-dm text-[#7A6E63] italic mb-6">{room.tagline}</p>
@@ -155,7 +155,7 @@ export default function RoomDetailPage({ params }: Props) {
               <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
                 About This Room
               </p>
-              <h2 className="font-cormorant text-3xl font-bold text-[#1A1714] mb-5">
+              <h2 className="font-cormorant text-3xl font-normal text-[#1A1714] mb-5">
                 {room.name}
               </h2>
               <p className="font-dm text-[#7A6E63] leading-relaxed text-[15px]">
@@ -191,7 +191,7 @@ export default function RoomDetailPage({ params }: Props) {
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
                   Explore More
                 </p>
-                <h2 className="font-cormorant text-3xl font-bold text-[#1A1714]">
+                <h2 className="font-cormorant text-3xl font-normal text-[#1A1714]">
                   Other rooms at Urban Nest
                 </h2>
               </div>

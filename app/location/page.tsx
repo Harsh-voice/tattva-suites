@@ -36,7 +36,7 @@ export default function LocationPage() {
           <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
             Location
           </p>
-          <h1 className="font-cormorant text-5xl lg:text-7xl font-bold text-white leading-[0.92] mb-8 max-w-2xl">
+          <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92] mb-8 max-w-2xl">
             Five minutes from where Pune works.
           </h1>
           <div className="flex items-start gap-3">
@@ -147,7 +147,7 @@ export default function LocationPage() {
             <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
               Directions
             </p>
-            <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-white mb-12">
+            <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-white mb-12">
               Getting here.
             </h2>
           </SectionReveal>
@@ -157,7 +157,7 @@ export default function LocationPage() {
               <SectionReveal key={from} delay={i * 0.12}>
                 <div className="bg-[#1A1714] p-8 h-full">
                   <div className="flex items-start justify-between gap-3 mb-5">
-                    <p className="font-cormorant text-xl font-bold text-white">
+                    <p className="font-cormorant text-xl font-normal text-white">
                       {from}
                     </p>
                     <span className="font-dm text-xs text-[#BFA06A] bg-[#2C2820] px-2.5 py-1 whitespace-nowrap shrink-0">
@@ -182,7 +182,7 @@ export default function LocationPage() {
               <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
                 Why Kharadi?
               </p>
-              <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-8">
+              <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-8">
                 Pune&apos;s fastest-growing IT corridor — and you&apos;d be 5 minutes from the centre of it.
               </h2>
               <div className="space-y-5 font-dm text-[#7A6E63] leading-relaxed text-sm">
@@ -221,7 +221,7 @@ export default function LocationPage() {
                     className="flex items-center justify-between py-5 border-b border-[#F0E8DE] last:border-0"
                   >
                     <span className="font-dm text-sm text-[#7A6E63]">{label}</span>
-                    <span className="font-cormorant text-2xl font-bold text-[#BFA06A]">
+                    <span className="font-cormorant text-2xl font-normal text-[#BFA06A]">
                       {value}
                     </span>
                   </div>
@@ -236,7 +236,7 @@ export default function LocationPage() {
       <section className="py-16 bg-[#F5EFE6] border-t border-[#E8DDD0]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <SectionReveal>
-            <p className="font-cormorant text-2xl font-bold text-[#1A1714]">
+            <p className="font-cormorant text-2xl font-normal text-[#1A1714]">
               Come see it for yourself.
             </p>
             <p className="font-dm text-sm text-[#7A6E63] mt-1">

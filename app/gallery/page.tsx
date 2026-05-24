@@ -49,7 +49,7 @@ export default function GalleryPage() {
               <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
                 Gallery
               </p>
-              <h1 className="font-cormorant text-5xl lg:text-7xl font-bold text-white leading-[0.92]">
+              <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92]">
                 See it before
                 <br />
                 <em className="text-[#BFA06A] not-italic">you decide.</em>
@@ -131,7 +131,7 @@ export default function GalleryPage() {
             <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
               By Room Type
             </p>
-            <h2 className="font-cormorant text-4xl font-bold text-white mb-12">
+            <h2 className="font-cormorant text-4xl font-normal text-white mb-12">
               Browse by accommodation
             </h2>
           </SectionReveal>

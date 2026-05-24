@@ -64,7 +64,7 @@ export default function ContactPage() {
           <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
             Contact
           </p>
-          <h1 className="font-cormorant text-5xl lg:text-7xl font-bold text-white leading-[0.92] mb-6 max-w-2xl">
+          <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92] mb-6 max-w-2xl">
             Let&apos;s find the right room for you.
           </h1>
           <p className="font-dm text-base text-white/45 max-w-lg">
@@ -253,7 +253,7 @@ export default function ContactPage() {
                   <p className="font-dm text-[10px] tracking-[0.2em] uppercase text-[#BFA06A] mb-3">
                     Response Time
                   </p>
-                  <p className="font-cormorant text-xl font-bold text-[#1A1714] mb-2">
+                  <p className="font-cormorant text-xl font-normal text-[#1A1714] mb-2">
                     Within 30 minutes.
                   </p>
                   <p className="font-dm text-xs text-[#7A6E63] leading-relaxed">
@@ -274,7 +274,7 @@ export default function ContactPage() {
             <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
               FAQ
             </p>
-            <h2 className="font-cormorant text-4xl font-bold text-[#1A1714] mb-12">
+            <h2 className="font-cormorant text-4xl font-normal text-[#1A1714] mb-12">
               Common questions.
             </h2>
           </SectionReveal>
@@ -283,7 +283,7 @@ export default function ContactPage() {
             {FAQ.map(({ q, a }, i) => (
               <SectionReveal key={q} delay={i * 0.08}>
                 <div className="py-6 border-b border-[#E8DDD0] last:border-0">
-                  <p className="font-cormorant text-xl font-bold text-[#1A1714] mb-2">
+                  <p className="font-cormorant text-xl font-normal text-[#1A1714] mb-2">
                     {q}
                   </p>
                   <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">

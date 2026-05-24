@@ -51,7 +51,7 @@ export default function RoomCard({ room, index = 0 }: Props) {
       <div className="flex flex-col flex-1 p-6 pb-7">
         <div className="mb-1 relative">
           <h3
-            className="font-cormorant font-bold text-[#1A1714] leading-tight inline-block"
+            className="font-cormorant font-normal text-[#1A1714] leading-tight inline-block"
             style={{ fontSize: "28px" }}
           >
             {room.name}

@@ -130,7 +130,7 @@ export default function HomePage() {
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
                   About Urban Nest
                 </p>
-                <h2 className="font-cormorant font-bold text-[#1A1714] leading-tight mb-6"
+                <h2 className="font-cormorant font-normal text-[#1A1714] leading-tight mb-6"
                   style={{ fontSize: "clamp(36px, 4vw, 52px)" }}
                 >
                   Built for women who don&apos;t want to choose between a career
@@ -170,7 +170,7 @@ export default function HomePage() {
                   04 ROOM TYPES
                 </p>
                 <h2
-                  className="font-cormorant font-bold text-[#1A1714] leading-tight"
+                  className="font-cormorant font-normal text-[#1A1714] leading-tight"
                   style={{ fontSize: "clamp(48px, 6vw, 72px)" }}
                 >
                   Four room types.
@@ -234,7 +234,7 @@ export default function HomePage() {
                   Location
                 </p>
                 <h2
-                  className="font-cormorant font-bold text-[#1A1714] leading-tight mb-10"
+                  className="font-cormorant font-normal text-[#1A1714] leading-tight mb-10"
                   style={{ fontSize: "clamp(36px, 4vw, 52px)" }}
                 >
                   You&apos;re 5 minutes from Pune&apos;s biggest IT park.
@@ -361,7 +361,7 @@ export default function HomePage() {
                   Gallery
                 </p>
                 <h2
-                  className="font-cormorant font-bold text-[#1A1714]"
+                  className="font-cormorant font-normal text-[#1A1714]"
                   style={{ fontSize: "clamp(36px, 4vw, 52px)" }}
                 >
                   See the space.
@@ -483,7 +483,7 @@ export default function HomePage() {
             {/* Thin gold divider */}
             <div className="w-10 h-px bg-[#BFA06A] mx-auto mb-8" />
             <h2
-              className="font-cormorant font-bold text-white leading-tight mb-4 max-w-3xl mx-auto"
+              className="font-cormorant font-normal text-white leading-tight mb-4 max-w-3xl mx-auto"
               style={{ fontSize: "clamp(52px, 7vw, 88px)" }}
             >
               Ready to make Urban Nest your home?

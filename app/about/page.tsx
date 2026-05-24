@@ -52,7 +52,7 @@ export default function AboutPage() {
           <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
             About
           </p>
-          <h1 className="font-cormorant text-5xl lg:text-7xl font-bold text-white leading-[0.92] max-w-3xl mb-8">
+          <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92] max-w-3xl mb-8">
             We built what we wished existed.
           </h1>
           <p className="font-dm text-base text-white/50 max-w-xl leading-relaxed">
@@ -74,7 +74,7 @@ export default function AboutPage() {
                 <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
                   The Story
                 </p>
-                <h2 className="font-cormorant text-4xl lg:text-[42px] font-bold text-[#1A1714] leading-tight mb-8">
+                <h2 className="font-cormorant text-4xl lg:text-[42px] font-normal text-[#1A1714] leading-tight mb-8">
                   Kharadi&apos;s IT corridor has the best jobs in Pune. The
                   accommodation didn&apos;t match.
                 </h2>
@@ -123,7 +123,7 @@ export default function AboutPage() {
                       <span className="font-dm text-sm text-[#7A6E63]">
                         {label}
                       </span>
-                      <span className="font-cormorant text-2xl font-bold text-[#BFA06A]">
+                      <span className="font-cormorant text-2xl font-normal text-[#BFA06A]">
                         {value}
                       </span>
                     </div>
@@ -142,7 +142,7 @@ export default function AboutPage() {
             <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
               Our Principles
             </p>
-            <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-14 max-w-xl">
+            <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-14 max-w-xl">
               Four things we won&apos;t compromise on.
             </h2>
           </SectionReveal>
@@ -154,7 +154,7 @@ export default function AboutPage() {
                   <span className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4 block">
                     {num}
                   </span>
-                  <h3 className="font-cormorant text-2xl font-bold text-[#1A1714] mb-3">
+                  <h3 className="font-cormorant text-2xl font-normal text-[#1A1714] mb-3">
                     {title}
                   </h3>
                   <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">
@@ -175,7 +175,7 @@ export default function AboutPage() {
               <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-5">
                 The Difference
               </p>
-              <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-[#1A1714] leading-tight mb-8">
+              <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-[#1A1714] leading-tight mb-8">
                 The kind of PG your parents won&apos;t worry about.
               </h2>
               <ul className="space-y-4">
@@ -238,7 +238,7 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10 flex flex-col lg:flex-row items-center justify-between gap-8">
           <SectionReveal>
             <div>
-              <p className="font-cormorant text-3xl font-bold text-[#1A1714] mb-2">
+              <p className="font-cormorant text-3xl font-normal text-[#1A1714] mb-2">
                 Interested in a room?
               </p>
               <p className="font-dm text-sm text-[#7A6E63]">

@@ -59,7 +59,7 @@ export default function RoomsPage() {
               <p className="font-dm text-[11px] tracking-[0.28em] uppercase text-[#BFA06A] mb-6">
                 Accommodation
               </p>
-              <h1 className="font-cormorant text-5xl lg:text-7xl font-bold text-white leading-[0.92]">
+              <h1 className="font-cormorant text-5xl lg:text-7xl font-normal text-white leading-[0.92]">
                 Four rooms.
                 <br />
                 <em className="text-[#BFA06A] not-italic">One standard.</em>
@@ -92,7 +92,7 @@ export default function RoomsPage() {
           <SectionReveal delay={0.4}>
             <div className="bg-[#F5EFE6] border border-[#E8DDD0] p-8 lg:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
               <div>
-                <p className="font-cormorant text-2xl font-bold text-[#1A1714] mb-1">
+                <p className="font-cormorant text-2xl font-normal text-[#1A1714] mb-1">
                   Not sure which room fits?
                 </p>
                 <p className="font-dm text-sm text-[#7A6E63]">
@@ -121,7 +121,7 @@ export default function RoomsPage() {
             <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
               At a Glance
             </p>
-            <h2 className="font-cormorant text-4xl lg:text-5xl font-bold text-white leading-tight mb-12">
+            <h2 className="font-cormorant text-4xl lg:text-5xl font-normal text-white leading-tight mb-12">
               All rooms include these as standard.
             </h2>
           </SectionReveal>
@@ -168,7 +168,7 @@ export default function RoomsPage() {
             <p className="font-dm text-[11px] tracking-[0.2em] uppercase text-[#BFA06A] mb-4">
               FAQ
             </p>
-            <h2 className="font-cormorant text-4xl font-bold text-[#1A1714] mb-12">
+            <h2 className="font-cormorant text-4xl font-normal text-[#1A1714] mb-12">
               Questions about our rooms.
             </h2>
           </SectionReveal>
@@ -177,7 +177,7 @@ export default function RoomsPage() {
             {FAQ.map(({ q, a }, i) => (
               <SectionReveal key={q} delay={i * 0.08}>
                 <div className="py-6 border-b border-[#F0E8DE] last:border-0">
-                  <p className="font-cormorant text-xl font-bold text-[#1A1714] mb-2">
+                  <p className="font-cormorant text-xl font-normal text-[#1A1714] mb-2">
                     {q}
                   </p>
                   <p className="font-dm text-sm text-[#7A6E63] leading-relaxed">

@@ -28,7 +28,7 @@ export default function Footer() {
           {/* Brand column */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex flex-col leading-none mb-5">
-              <span className="font-cormorant text-2xl font-bold text-white tracking-wide">
+              <span className="font-cormorant text-2xl font-normal text-white tracking-wide">
                 Urban Nest
               </span>
               <span className="font-dm text-[10px] tracking-[0.22em] uppercase text-[#BFA06A] mt-0.5">

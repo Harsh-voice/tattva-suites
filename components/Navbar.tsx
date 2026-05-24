@@ -38,7 +38,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex flex-col leading-none group">
           <span
-            className={`font-cormorant text-2xl font-bold tracking-wide transition-colors duration-300 ${
+            className={`font-cormorant text-2xl font-normal tracking-wide transition-colors duration-300 ${
               scrolled ? "text-[#1A1714]" : "text-white"
             }`}
           >
